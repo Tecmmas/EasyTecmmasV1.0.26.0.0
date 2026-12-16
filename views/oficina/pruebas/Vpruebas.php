@@ -1,159 +1,165 @@
 <!DOCTYPE html>
 <html class=" ">
 
-    <head>
-        <!-- 
+<head>
+    <!--
                  * @Package: Complete Admin - Responsive Theme
                  * @Subpackage: Bootstrap
                  * @Version: BS4-1.0
                  * This file is part of Complete Admin Theme.
         -->
-        <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
-        <meta charset="utf-8" />
-        <title>ADMINISTRAR VEHICULO</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-        <meta content="" name="description" />
-        <meta content="" name="author" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+    <meta charset="utf-8" />
+    <title>ADMINISTRAR VEHICULO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta content="" name="description" />
+    <meta content="" name="author" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-        <link rel="shortcut icon" href="<?php echo base_url(); ?>assets/images/favicon.png" type="image/x-icon" />
-        <!-- Favicon -->
-        <link rel="apple-touch-icon-precomposed"
-              href="<?php echo base_url(); ?>assets/images/apple-touch-icon-57-precomposed.png"> <!-- For iPhone -->
-        <link rel="apple-touch-icon-precomposed" sizes="114x114"
-              href="<?php echo base_url(); ?>assets/images/apple-touch-icon-114-precomposed.png">
-        <!-- For iPhone 4 Retina display -->
-        <link rel="apple-touch-icon-precomposed" sizes="72x72"
-              href="<?php echo base_url(); ?>assets/images/apple-touch-icon-72-precomposed.png"> <!-- For iPad -->
-        <link rel="apple-touch-icon-precomposed" sizes="144x144"
-              href="<?php echo base_url(); ?>assets/images/apple-touch-icon-144-precomposed.png">
-        <!-- For iPad Retina display -->
-
-
+    <link rel="shortcut icon" href="<?php echo base_url(); ?>assets/images/favicon.png" type="image/x-icon" />
+    <!-- Favicon -->
+    <link rel="apple-touch-icon-precomposed"
+        href="<?php echo base_url(); ?>assets/images/apple-touch-icon-57-precomposed.png"> <!-- For iPhone -->
+    <link rel="apple-touch-icon-precomposed" sizes="114x114"
+        href="<?php echo base_url(); ?>assets/images/apple-touch-icon-114-precomposed.png">
+    <!-- For iPhone 4 Retina display -->
+    <link rel="apple-touch-icon-precomposed" sizes="72x72"
+        href="<?php echo base_url(); ?>assets/images/apple-touch-icon-72-precomposed.png"> <!-- For iPad -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144"
+        href="<?php echo base_url(); ?>assets/images/apple-touch-icon-144-precomposed.png">
+    <!-- For iPad Retina display -->
 
 
-        <!-- CORE CSS FRAMEWORK - START -->
-        <link href="<?php echo base_url(); ?>assets/plugins/pace/pace-theme-flash.css" rel="stylesheet" type="text/css"
-              media="screen" />
-        <link href="<?php echo base_url(); ?>assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet"
-              type="text/css" />
-          <!-- <link href="<?php echo base_url(); ?>assets/plugins/bootstrap/css/bootstrap-theme.min.css" rel="stylesheet" type="text/css"/> -->
-        <link href="<?php echo base_url(); ?>assets/fonts/font-awesome/css/font-awesome.css" rel="stylesheet"
-              type="text/css" />
-        <link href="<?php echo base_url(); ?>assets/css/animate.min.css" rel="stylesheet" type="text/css" />
-        <link href="<?php echo base_url(); ?>assets/plugins/perfect-scrollbar/perfect-scrollbar.css" rel="stylesheet"
-              type="text/css" />
-        <link href="<?php echo base_url(); ?>assets/plugins/icheck/skins/all.css" rel="stylesheet" type="text/css"
-              media="screen" />
-        <!-- CORE CSS FRAMEWORK - END -->
 
-        <!-- HEADER SCRIPTS INCLUDED ON THIS PAGE - START -->
-        <link href="<?php echo base_url(); ?>assets/plugins/jquery-ui/smoothness/jquery-ui.min.css" rel="stylesheet"
-              type="text/css" media="screen" />
-        <link href="<?php echo base_url(); ?>assets/plugins/select2/select2.css" rel="stylesheet" type="text/css"
-              media="screen" />
 
-        <link href="<?php echo base_url(); ?>assets/plugins/datatables/css/datatables.min.css" rel="stylesheet"
-              type="text/css" media="screen" />
-          <!--<link href="<?php echo base_url(); ?>assets/plugins/datatables/extensions/TableTools/css/dataTables.tableTools.min.css" rel="stylesheet" type="text/css" media="screen"/>-->
-          <!--        <link href="<?php echo base_url(); ?>assets/plugins/datatables/extensions/Responsive/css/dataTables.responsive.css" rel="stylesheet" type="text/css" media="screen"/>
+    <!-- CORE CSS FRAMEWORK - START -->
+    <link href="<?php echo base_url(); ?>assets/plugins/pace/pace-theme-flash.css" rel="stylesheet" type="text/css"
+        media="screen" />
+    <link href="<?php echo base_url(); ?>assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet"
+        type="text/css" />
+    <!-- <link href="<?php echo base_url(); ?>assets/plugins/bootstrap/css/bootstrap-theme.min.css" rel="stylesheet" type="text/css"/> -->
+    <link href="<?php echo base_url(); ?>assets/fonts/font-awesome/css/font-awesome.css" rel="stylesheet"
+        type="text/css" />
+    <link href="<?php echo base_url(); ?>assets/css/animate.min.css" rel="stylesheet" type="text/css" />
+    <link href="<?php echo base_url(); ?>assets/plugins/perfect-scrollbar/perfect-scrollbar.css" rel="stylesheet"
+        type="text/css" />
+    <link href="<?php echo base_url(); ?>assets/plugins/icheck/skins/all.css" rel="stylesheet" type="text/css"
+        media="screen" />
+    <!-- CORE CSS FRAMEWORK - END -->
+
+    <!-- HEADER SCRIPTS INCLUDED ON THIS PAGE - START -->
+    <link href="<?php echo base_url(); ?>assets/plugins/jquery-ui/smoothness/jquery-ui.min.css" rel="stylesheet"
+        type="text/css" media="screen" />
+    <link href="<?php echo base_url(); ?>assets/plugins/select2/select2.css" rel="stylesheet" type="text/css"
+        media="screen" />
+
+    <link href="<?php echo base_url(); ?>assets/plugins/datatables/css/datatables.min.css" rel="stylesheet"
+        type="text/css" media="screen" />
+    <!--<link href="<?php echo base_url(); ?>assets/plugins/datatables/extensions/TableTools/css/dataTables.tableTools.min.css" rel="stylesheet" type="text/css" media="screen"/>-->
+    <!--        <link href="<?php echo base_url(); ?>assets/plugins/datatables/extensions/Responsive/css/dataTables.responsive.css" rel="stylesheet" type="text/css" media="screen"/>
                   <link href="<?php echo base_url(); ?>assets/plugins/datatables/extensions/Responsive/bootstrap/3/dataTables.bootstrap.css" rel="stylesheet" type="text/css" media="screen"/>-->
 
-        <!-- HEADER SCRIPTS INCLUDED ON THIS PAGE - END -->
+    <!-- HEADER SCRIPTS INCLUDED ON THIS PAGE - END -->
 
 
-        <!-- CORE CSS TEMPLATE - START -->
-        <link href="<?php echo base_url(); ?>assets/css/style.css" rel="stylesheet" type="text/css" />
-        <link href="<?php echo base_url(); ?>assets/css/responsive.css" rel="stylesheet" type="text/css" />
-        <link href="<?php echo base_url(); ?>assets/css/tecmmas.css" rel="stylesheet" type="text/css" />
-        <!-- CORE CSS TEMPLATE - END -->
+    <!-- CORE CSS TEMPLATE - START -->
+    <link href="<?php echo base_url(); ?>assets/css/style.css" rel="stylesheet" type="text/css" />
+    <link href="<?php echo base_url(); ?>assets/css/responsive.css" rel="stylesheet" type="text/css" />
+    <link href="<?php echo base_url(); ?>assets/css/tecmmas.css" rel="stylesheet" type="text/css" />
+    <!-- CORE CSS TEMPLATE - END -->
 
-    </head>
-    <!-- END HEAD -->
-    <!--<form action="<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/gestionar" method="post" >-->
-    <!-- BEGIN BODY -->
+    <style>
+        /* Los toasts/alertas de SweetAlert deben verse por encima de los modales (RTmecModal, Modal-token) */
+        .swal2-container {
+            z-index: 999999 !important;
+        }
+    </style>
+</head>
+<!-- END HEAD -->
+<!--<form action="<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/gestionar" method="post" >-->
+<!-- BEGIN BODY -->
 
-    <body class=" ">
+<body class=" ">
 
-        <!-- START TOPBAR -->
-        <div class='page-topbar '>
-            <div class='logo-area'>
-
-            </div>
-            <div class='quick-area'>
-                <div class='float-left'>
-                    <ul class="info-menu left-links list-inline list-unstyled">
-                        <li class="message-toggle-wrapper list-inline-item">
-                            <ul class="dropdown-menu messages animated fadeIn">
-                                <li class="list dropdown-item">
-                                </li>
-                            </ul>
-                        </li>
-                </div>
-            </div>
+    <!-- START TOPBAR -->
+    <div class='page-topbar '>
+        <div class='logo-area'>
 
         </div>
-        <!-- END TOPBAR -->
-        <br><br>
-        <!-- START CONTENT -->
-
-        <section class="box ">
-            <header class="panel_header">
-                <h2 class="title pull-left">GESTION DE PRUEBAS</h2>
-            </header>
-            <div class="content-body">
-                <input type="button" class="btn btn-block bot_azul" style="width: 100px"
-                       onclick="location.href = '../CPrincipal';" value="Atras" /><br>
-                <table style="width: 100%;text-align: left">
-                    <tr>
-
-                        <td style="text-align: left;width: 100px">
-                            <label for="placa">PLACA<br />
-                                <input type="text" id="placa" name="placa" class="form-control" value="<?php
-                                if (isset($placa)) {
-                                    echo $placa;
-                                }
-                                ?>" />
-                            </label>
-                        </td>
-                        <td style="text-align: left;width: 200px">
-                            <input type="button" onclick="consultar();" name="button" class="btn bot_azul btn-block"
-                                   style="width: 150px" value="Consultar" />
-                        </td>
-                    </tr>
-                </table>
-                <br>
-                <div class="col-xs-12">
-                    <table id="example-1" class="table table-striped dt-responsive display">
-                        <thead>
-                            <tr>
-                                <th>Placa</th>
-                                <th>Tipo</th>
-                                <th>Clase</th>
-                                <th>Combustible</th>
-                                <th>RTMec</th>
-                                <th>Preventiva</th>
-                                <th>Prueba libre</th>
-                            </tr>
-                        </thead>
-                        <tfoot>
-                            <tr>
-                                <th>Placa</th>
-                                <th>Tipo</th>
-                                <th>Clase</th>
-                                <th>Combustible</th>
-                                <th>RTMec</th>
-                                <th>Preventiva</th>
-                                <th>Prueba libre</th>
-                            </tr>
-                        </tfoot>
-                        <tbody id="resulVehiculo">
-                        </tbody>
-                    </table>
-                    <div id="div_error"></div>
-                </div>
+        <div class='quick-area'>
+            <div class='float-left'>
+                <ul class="info-menu left-links list-inline list-unstyled">
+                    <li class="message-toggle-wrapper list-inline-item">
+                        <ul class="dropdown-menu messages animated fadeIn">
+                            <li class="list dropdown-item">
+                            </li>
+                        </ul>
+                    </li>
             </div>
-        </section>
+        </div>
+
+    </div>
+    <!-- END TOPBAR -->
+    <br><br>
+    <!-- START CONTENT -->
+
+    <section class="box ">
+        <header class="panel_header">
+            <h2 class="title pull-left">GESTION DE PRUEBAS</h2>
+        </header>
+        <div class="content-body">
+            <input type="button" class="btn btn-block bot_azul" style="width: 100px"
+                onclick="location.href = '../CPrincipal';" value="Atras" /><br>
+            <table style="width: 100%;text-align: left">
+                <tr>
+
+                    <td style="text-align: left;width: 100px">
+                        <label for="placa">PLACA<br />
+                            <input type="text" id="placa" name="placa" class="form-control" value="<?php
+                                                                                                    if (isset($placa)) {
+                                                                                                        echo $placa;
+                                                                                                    }
+                                                                                                    ?>" />
+                        </label>
+                    </td>
+                    <td style="text-align: left;width: 200px">
+                        <input type="button" onclick="consultar();" name="button" class="btn bot_azul btn-block"
+                            style="width: 150px" value="Consultar" />
+                    </td>
+                </tr>
+            </table>
+            <br>
+            <div class="col-xs-12">
+                <table id="example-1" class="table table-striped dt-responsive display">
+                    <thead>
+                        <tr>
+                            <th>Placa</th>
+                            <th>Tipo</th>
+                            <th>Clase</th>
+                            <th>Combustible</th>
+                            <th>RTMec</th>
+                            <th>Preventiva</th>
+                            <th>Prueba libre</th>
+                        </tr>
+                    </thead>
+                    <tfoot>
+                        <tr>
+                            <th>Placa</th>
+                            <th>Tipo</th>
+                            <th>Clase</th>
+                            <th>Combustible</th>
+                            <th>RTMec</th>
+                            <th>Preventiva</th>
+                            <th>Prueba libre</th>
+                        </tr>
+                    </tfoot>
+                    <tbody id="resulVehiculo">
+                    </tbody>
+                </table>
+                <div id="div_error"></div>
+            </div>
+        </div>
+    </section>
     </section>
     <!-- END CONTENT -->
 
@@ -168,10 +174,10 @@
     <script src="<?php echo base_url(); ?>assets/plugins/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
     <script src="<?php echo base_url(); ?>assets/plugins/pace/pace.min.js" type="text/javascript"></script>
     <script src="<?php echo base_url(); ?>assets/plugins/perfect-scrollbar/perfect-scrollbar.min.js"
-    type="text/javascript"></script>
+        type="text/javascript"></script>
     <script src="<?php echo base_url(); ?>assets/plugins/viewport/viewportchecker.js" type="text/javascript"></script>
     <script>
-                                window.jQuery || document.write('<script src="<?php echo base_url(); ?>assets/js/jquery-1.11.2.min.js"><\/script>');
+        window.jQuery || document.write('<script src="<?php echo base_url(); ?>assets/js/jquery-1.11.2.min.js"><\/script>');
     </script>
     <!-- CORE JS FRAMEWORK - END -->
 
@@ -180,13 +186,13 @@
     <!-- OTHER SCRIPTS INCLUDED ON THIS PAGE - START -->
 
     <script src="<?php echo base_url(); ?>assets/plugins/inputmask/min/jquery.inputmask.bundle.min.js"
-    type="text/javascript"></script>
-    <script src="<?php echo base_url(); ?>assets/plugins/jquery-ui/smoothness/jquery-ui.min.js"
-    type="text/javascript"></script>
+        type="text/javascript"></script>
+    <script src="<?php echo base_url(); ?>assets/plugins/jquery-ui/smoothness/jquery-ui.min.js" type="text/javascript">
+    </script>
     <script src="<?php echo base_url(); ?>assets/plugins/select2/select2.min.js" type="text/javascript"></script>
-    <script src="<?php echo base_url(); ?>assets/plugins/datatables/js/dataTables.min.js"
-    type="text/javascript"></script>
-<!--    <script src="<?php echo base_url(); ?>assets/plugins/datatables/extensions/TableTools/js/dataTables.tableTools.min.js" type="text/javascript"></script>
+    <script src="<?php echo base_url(); ?>assets/plugins/datatables/js/dataTables.min.js" type="text/javascript">
+    </script>
+    <!--    <script src="<?php echo base_url(); ?>assets/plugins/datatables/extensions/TableTools/js/dataTables.tableTools.min.js" type="text/javascript"></script>
 <script src="<?php echo base_url(); ?>assets/plugins/datatables/extensions/Responsive/js/dataTables.responsive.min.js" type="text/javascript"></script>
 <script src="<?php echo base_url(); ?>assets/plugins/datatables/extensions/Responsive/bootstrap/3/dataTables.bootstrap.js" type="text/javascript"></script>-->
     <!-- OTHER SCRIPTS INCLUDED ON THIS PAGE - END -->
@@ -204,17 +210,25 @@
             <div class="modal-content">
                 <div class="modal-header">
                     <h4 class="modal-title" id="titulo_">REVISION TECNICOMECÁNICA</h4>
+                    <button type="button" class="close" id="btn-close-modal-rtm" data-dismiss="modal" aria-label="Close" style="font-size: 2rem; line-height: 1; padding: 0 10px; background: none; border: none;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
                 </div>
                 <div class="modal-body" style="background: whitesmoke">
+                    <div id="recaudoColpatria" style="display:none;position:absolute;top:8px;right:48px;font-size:11px;line-height:1.2">
+                        <label style="margin:0;font-weight:normal;cursor:pointer">
+                            <input id="chkRecaudoColpatria" type="checkbox" style="vertical-align:middle;margin:0 3px 0 0" /> Recaudo Colpatria
+                        </label>
+                    </div>
                     <table class="table">
                         <tr id="facturacion">
-                            <td style="width: 25%;text-align: right">
+                            <td style="width: 25%;text-align: left;padding-left: 10px">
                                 FACTURA No
                             </td>
                             <td style="width: 30%;text-align: left;padding-left: 10px">
                                 <input id="noFactura" type="text" class="form-control" />
                             </td>
-                            <td style="width: 20%;text-align: right">
+                            <td style="width: 20%;text-align: left;padding-left: 10px">
                                 COSTO $
                             </td>
                             <td style="width: 25%;text-align: left;padding-left: 10px">
@@ -222,7 +236,7 @@
                             </td>
                         </tr>
                         <tr id="pin">
-                            <td style="text-align: right">
+                            <td style="text-align: left;padding-left: 10px">
                                 PIN
                             </td>
                             <td colspan="3" style="text-align: left;padding-left: 10px">
@@ -230,18 +244,16 @@
                             </td>
                         </tr>
                         <tr id="pinQuemado">
-                            <td style="text-align: right">
-                                <input id="chkpinQuemado" tabindex="1" type="checkbox" style="transform: scale(2.0)"
-                                       />
+                            <td style="text-align: left;padding-left: 10px">
+                                <input id="chkpinQuemado" tabindex="1" type="checkbox" style="transform: scale(2.0)" />
                             </td>
                             <td style="text-align: left;padding-left: 10px" colspan="3">
                                 PIN QUEMADO DESDE AUDIWEB
                             </td>
                         </tr>
                         <tr id="moduloPrerevision">
-                            <td style="text-align: right">
-                                <input id="chkModuloPre" tabindex="1" type="checkbox" style="transform: scale(2.0)"
-                                       />
+                            <td style="text-align: left;padding-left: 10px">
+                                <input id="chkModuloPre" tabindex="1" type="checkbox" style="transform: scale(2.0)" />
                             </td>
                             <td style="text-align: left;padding-left: 10px" colspan="4">
                                 PREREVISION FÍSICA
@@ -249,27 +261,27 @@
                         </tr>
 
                         <tr id="aplicares2703">
-                            <td style="text-align: right">
-                                <input id="chkAplicaRes2703" tabindex="1" type="checkbox" style="transform: scale(2.0)"
-                                       />
+                            <td style="text-align: left;padding-left: 10px">
+                                <input id="chkAplicaRes2703" tabindex="1" type="checkbox"
+                                    style="transform: scale(2.0)" />
                             </td>
-                            <td style="text-align: left;padding-left: 10px" colspan="2">
+                            <td style="text-align: left;padding-left: 10px" colspan="3">
                                 Aplica Resolución 2703 de 2023 <a
                                     href="https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152048"
                                     target="_blank">Más información</a><br>
                             </td>
                         </tr>
                         <tr id="autoregulado">
-                            <td style="text-align: right">
+                            <td style="text-align: left;padding-left: 10px">
                                 <input id="chkAutoregulado" tabindex="1" onchange="chkAutoregulado(this.value)"
-                                       type="checkbox" style="transform: scale(2.0)"  />
+                                    type="checkbox" style="transform: scale(2.0)" />
                             </td>
-                            <td style="text-align: left;padding-left: 10px" colspan="2">
+                            <td style="text-align: left;padding-left: 10px" colspan="3">
                                 El vehículo pertenece al programa de autoregulación.<br>
                             </td>
                         </tr>
                         <tr id="infoRes">
-                            <td style="text-align: justify">
+                            <td style="text-align: left;padding-left: 10px" colspan="4">
                                 <label><strong>Nota: </strong> Para dar cumplimiento con la resolución 2703 de 2023
                                     asegúrese de realizar la prueba de opacidad con la versión >= 1.0.20.0.0 en los
                                     dispositivos móviles.</label>
@@ -284,55 +296,146 @@
                            padding: 5px;border: solid gray 2px;
                            border-radius:  15px 15px 15px 15px;color: gray">ESPERANDO ASIGNACIÓN</label>
                     <br>
-                    <h5 id="titPruebas">Pruebas</h5>
-                    <table id="tabPruebas" class="table">
+                    <!-- <h5 id="titPruebas">Pruebas</h5> -->
+                    <!-- <table id="tabPruebas" class="table">
                         <tr>
 
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="luxometro" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="luxometro" disabled /></td>
                             <td style="padding-left: 10px">LUXÓMETRO</td>
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="opacidad" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="opacidad" disabled /></td>
                             <td style="padding-left: 10px">OPACIDAD</td>
                         </tr>
                         <tr>
-                            <td><input type="checkbox" style="transform: scale(2.0)"  id="gases"
-                                       disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="gases" disabled /></td>
                             <td style="padding-left: 10px">GASES</td>
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="camara" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="camara" disabled /></td>
                             <td style="padding-left: 10px">CAMARA</td>
                         </tr>
                         <tr>
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="taximetro" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="taximetro" disabled /></td>
                             <td style="padding-left: 10px">TAXIMETRO</td>
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="frenometro" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="frenometro" disabled /></td>
                             <td style="padding-left: 10px">FRENOMETRO</td>
                         </tr>
                         <tr>
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="visual" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="visual" disabled /></td>
                             <td style="padding-left: 10px">VISUAL</td>
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="suspension" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="suspension" disabled /></td>
                             <td style="padding-left: 10px">SUSPENSIÓN</td>
                         </tr>
                         <tr>
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="alineacion" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="alineacion" disabled /></td>
                             <td style="padding-left: 10px">ALINEACIÓN</td>
-                            <td><input type="checkbox" style="transform: scale(2.0)" 
-                                       id="sonometro" disabled /></td>
+                            <td><input type="checkbox" style="transform: scale(2.0)" id="sonometro" disabled /></td>
                             <td style="padding-left: 10px">SONOMETRIA</td>
                         </tr>
-                    </table>
+                    </table> -->
+                    <div id="infotecnomecanica">
+                        <div class="mb-3">
+                            <h5 id="titPruebas" class="fw-bold mb-1">Pruebas</h5>
+                            <div class="alert alert-warning py-2 px-3 m-0 d-inline-block small fw-bold text-dark" role="alert" id="mensjaesicov2">
+                                <i class="bi bi-exclamation-triangle-fill me-1"></i>
+                                <strong>Importante:</strong> Seleccione la línea de inspección y ordene las pruebas según el flujo de ejecución en pista. Este orden se registrará en SICOV y no podrá ser alterado.
+                            </div>
+                        </div>
+
+                        <!-- SELECT DE LÍNEAS DE INSPECCIÓN -->
+                        <div class="row mb-4">
+                            <div class="col-lg-12 col-md-12">
+                                <div class="card border-0 shadow-sm bg-light">
+                                    <div class="card-body py-3">
+                                        <div class="d-flex align-items-center gap-2 mb-2">
+                                            <i class="bi bi-layout-three-columns fs-4 text-primary"></i>
+                                            <label for="lineaInspeccion" class="form-label fw-bold mb-0">
+                                                Línea de Inspección:
+                                            </label>
+                                            <span class="badge bg-primary rounded-pill ms-auto">
+                                                <i class="bi bi-check-circle-fill me-1"></i>
+                                                <?= count($lineasinspeccion ?? []) ?> disponibles
+                                            </span>
+                                        </div>
+
+                                        <select class="form-control"
+                                            id="lineaInspeccion"
+                                            name="lineaInspeccion"
+                                            required>
+                                            <option value="">-- Seleccione una línea de inspección --</option>
+                                            <?php foreach (($lineasinspeccion ?? []) as $linea): ?>
+                                                <option value="<?= $linea['nombre'] ?>">
+                                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                                    <?= $linea['nombre'] ?>
+                                                </option>
+                                            <?php endforeach; ?>
+                                        </select>
+
+                                        <div class="form-text text-muted small mt-2">
+                                            <i class="bi bi-info-circle me-1"></i>
+                                            Seleccione la línea de inspección que se utilizará para las pruebas en pista
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <ul id="listaPruebas" class="list-group" style="max-width:100%">
+                        <li class="list-group-item" data-id="luxometro" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="luxometro" disabled />
+                            <span>LUXÓMETRO</span>
+                        </li>
+                        <li class="list-group-item" data-id="opacidad" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="opacidad" disabled />
+                            <span>OPACIDAD</span>
+                        </li>
+                        <li class="list-group-item" data-id="gases" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="gases" disabled />
+                            <span>GASES</span>
+                        </li>
+                        <li class="list-group-item" data-id="camara" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="camara" disabled />
+                            <span>CÁMARA</span>
+                        </li>
+                        <li class="list-group-item" data-id="taximetro" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="taximetro" disabled />
+                            <span>TAXÍMETRO</span>
+                        </li>
+                        <li class="list-group-item" data-id="frenometro" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="frenometro" disabled />
+                            <span>FRENÓMETRO</span>
+                        </li>
+                        <li class="list-group-item" data-id="visual" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="visual" disabled />
+                            <span>VISUAL</span>
+                        </li>
+                        <li class="list-group-item" data-id="suspension" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="suspension" disabled />
+                            <span>SUSPENSIÓN</span>
+                        </li>
+                        <li class="list-group-item" data-id="alineacion" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="alineacion" disabled />
+                            <span>ALINEACIÓN</span>
+                        </li>
+                        <li class="list-group-item" data-id="sonometro" style="display:flex;align-items:center">
+                            <i class="fa fa-bars" style="cursor:move;margin-right:10px;color:#999"></i>
+                            <input type="checkbox" style="transform: scale(1.6);margin-right:10px" id="sonometro" disabled />
+                            <span>SONOMETRÍA</span>
+                        </li>
+                    </ul>
                 </div>
                 <div class="modal-footer">
-                    <button data-dismiss="modal" class="btn btn-default" type="button">CANCELAR</button>
+                    <button id="btn-cancelar-modal-rtm" data-dismiss="modal" class="btn btn-default"
+                        type="button">CANCELAR</button>
+                    <!-- <input type="hidden" id="tipoinspeccion"> -->
                     <button id="btnAsignar" class="btn btn-success" type="button"
-                            onclick="asignarPrueba()">ASIGNAR</button>
+                        onclick="asignarPrueba()">ASIGNAR</button>
                 </div>
             </div>
         </div>
@@ -365,227 +468,304 @@
     <!-- modal end -->
     <!--<script src="<?php echo base_url(); ?>assets/sesion.js"  type="text/javascript"></script>-->}
     <!--<script src="<?php echo base_url(); ?>application/libraries/sesion.js"  type="text/javascript"></script>-->
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const selectLinea = document.getElementById('lineaInspeccion');
+            const STORAGE_KEY = 'lineaInspeccionSeleccionada';
+
+            // Recuperar línea guardada al cargar la página
+            const lineaGuardada = localStorage.getItem(STORAGE_KEY);
+            if (lineaGuardada) {
+                selectLinea.value = lineaGuardada;
+            }
+
+            // Guardar línea seleccionada cuando cambie
+            selectLinea.addEventListener('change', function() {
+                const valorSeleccionado = this.value;
+                if (valorSeleccionado) {
+                    localStorage.setItem(STORAGE_KEY, valorSeleccionado);
+                    console.log('Línea guardada:', valorSeleccionado);
+
+                    // Opcional: Mostrar mensaje de confirmación
+                    mostrarMensajeConfirmacion(valorSeleccionado);
+                } else {
+                    localStorage.removeItem(STORAGE_KEY);
+                }
+            });
+        });
+
+        // Función para mostrar mensaje de confirmación (opcional)
+        function mostrarMensajeConfirmacion(linea) {
+            const alertaExistente = document.querySelector('.alert-linea-guardada');
+            if (alertaExistente) {
+                alertaExistente.remove();
+            }
+
+            const alerta = document.createElement('div');
+            alerta.className = 'alert alert-success alert-linea-guardada py-1 px-3 mt-2 small';
+            alerta.innerHTML = `
+        <i class="bi bi-check-circle-fill me-1"></i>
+        Línea <strong>${linea}</strong> guardada correctamente
+    `;
+
+            const selectContainer = document.getElementById('lineaInspeccion').closest('.card-body') ||
+                document.getElementById('lineaInspeccion').parentElement;
+            selectContainer.appendChild(alerta);
+
+            // Ocultar después de 3 segundos
+            setTimeout(() => {
+                alerta.style.transition = 'opacity 0.5s';
+                alerta.style.opacity = '0';
+                setTimeout(() => alerta.remove(), 500);
+            }, 3000);
+        }
+    </script>
+
     <script type="text/javascript">
         var facturacion = '<?php
-                                       if (isset($facturacion)) {
-                                           echo $facturacion;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($facturacion)) {
+                                echo $facturacion;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var valorRtmecLiviano = '<?php
-                                       if (isset($valorRtmecLiviano)) {
-                                           echo $valorRtmecLiviano;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                    if (isset($valorRtmecLiviano)) {
+                                        echo $valorRtmecLiviano;
+                                    } else {
+                                        echo '0';
+                                    }
+                                    ?>';
         var valorRtmecPesado = '<?php
-                                       if (isset($valorRtmecPesado)) {
-                                           echo $valorRtmecPesado;
-                                       } else {
-                                           echo '0';
-                                       }
+                                if (isset($valorRtmecPesado)) {
+                                    echo $valorRtmecPesado;
+                                } else {
+                                    echo '0';
+                                }
                                 ?>';
         var valorRtmecMoto = '<?php
-                                       if (isset($valorRtmecMoto)) {
-                                           echo $valorRtmecMoto;
-                                       } else {
-                                           echo '0';
-                                       }
+                                if (isset($valorRtmecMoto)) {
+                                    echo $valorRtmecMoto;
+                                } else {
+                                    echo '0';
+                                }
                                 ?>';
         var valorPreventivaLiviano = '<?php
-                                       if (isset($valorPreventivaLiviano)) {
-                                           echo $valorPreventivaLiviano;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                        if (isset($valorPreventivaLiviano)) {
+                                            echo $valorPreventivaLiviano;
+                                        } else {
+                                            echo '0';
+                                        }
+                                        ?>';
         var valorPreventivaPesado = '<?php
-                                       if (isset($valorPreventivaPesado)) {
-                                           echo $valorPreventivaPesado;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                        if (isset($valorPreventivaPesado)) {
+                                            echo $valorPreventivaPesado;
+                                        } else {
+                                            echo '0';
+                                        }
+                                        ?>';
         var valorPreventivaMoto = '<?php
-                                       if (isset($valorPreventivaMoto)) {
-                                           echo $valorPreventivaMoto;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                    if (isset($valorPreventivaMoto)) {
+                                        echo $valorPreventivaMoto;
+                                    } else {
+                                        echo '0';
+                                    }
+                                    ?>';
         var valorPreventivaMoto = '<?php
-                                       if (isset($valorPreventivaMoto)) {
-                                           echo $valorPreventivaMoto;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                    if (isset($valorPreventivaMoto)) {
+                                        echo $valorPreventivaMoto;
+                                    } else {
+                                        echo '0';
+                                    }
+                                    ?>';
         var activoSicov = '<?php
-                                       if (isset($activoSicov)) {
-                                           echo $activoSicov;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($activoSicov)) {
+                                echo $activoSicov;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var idCdaRUNT = '<?php
-                                       if (isset($idCdaRUNT)) {
-                                           echo $idCdaRUNT;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($idCdaRUNT)) {
+                                echo $idCdaRUNT;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var idSoftwareRunt = '<?php
-                                       if (isset($idSoftwareRunt)) {
-                                           echo $idSoftwareRunt;
-                                       } else {
-                                           echo '0';
-                                       }
+                                if (isset($idSoftwareRunt)) {
+                                    echo $idSoftwareRunt;
+                                } else {
+                                    echo '0';
+                                }
                                 ?>';
         var idConsecutivoRunt = '<?php
-                                       if (isset($idConsecutivoRunt)) {
-                                           echo $idConsecutivoRunt;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                    if (isset($idConsecutivoRunt)) {
+                                        echo $idConsecutivoRunt;
+                                    } else {
+                                        echo '0';
+                                    }
+                                    ?>';
         var ipSicovAlternativo = '<?php
-                                       if (isset($ipSicovAlternativo)) {
-                                           echo $ipSicovAlternativo;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                    if (isset($ipSicovAlternativo)) {
+                                        echo $ipSicovAlternativo;
+                                    } else {
+                                        echo '0';
+                                    }
+                                    ?>';
         var sicovModoAlternativo = '<?php
-                                       if (isset($sicovModoAlternativo)) {
-                                           echo $sicovModoAlternativo;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                    if (isset($sicovModoAlternativo)) {
+                                        echo $sicovModoAlternativo;
+                                    } else {
+                                        echo '0';
+                                    }
+                                    ?>';
         var ipSicov = '<?php
-                                       if (isset($ipSicov)) {
-                                           echo $ipSicov;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                        if (isset($ipSicov)) {
+                            echo $ipSicov;
+                        } else {
+                            echo '0';
+                        }
+                        ?>';
         var usuarioSicov = '<?php
-                                       if (isset($usuarioSicov)) {
-                                           echo $usuarioSicov;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($usuarioSicov)) {
+                                echo $usuarioSicov;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var claveSicov = '<?php
-                                       if (isset($claveSicov)) {
-                                           echo $claveSicov;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($claveSicov)) {
+                                echo $claveSicov;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var moduloPrerevision = '<?php
-                                       if (isset($moduloPrerevision)) {
-                                           echo $moduloPrerevision;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                                    if (isset($moduloPrerevision)) {
+                                        echo $moduloPrerevision;
+                                    } else {
+                                        echo '0';
+                                    }
+                                    ?>';
         var sicov = '<?php
-                                       if (isset($sicov)) {
-                                           echo strtoupper($sicov);
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                        if (isset($sicov)) {
+                            echo strtoupper($sicov);
+                        } else {
+                            echo '0';
+                        }
+                        ?>';
         var asignarNoFactura = '<?php
-                                       if (isset($asignarNoFactura)) {
-                                           echo $asignarNoFactura;
-                                       } else {
-                                           echo '0';
-                                       }
+                                if (isset($asignarNoFactura)) {
+                                    echo $asignarNoFactura;
+                                } else {
+                                    echo '0';
+                                }
                                 ?>';
         var numFactura = '<?php
-                                       if (isset($numFactura)) {
-                                           echo $numFactura;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($numFactura)) {
+                                echo $numFactura;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var moduloCaptador = '<?php
-                                       if (isset($moduloCaptador)) {
-                                           echo $moduloCaptador;
-                                       } else {
-                                           echo '1';
-                                       }
+                                if (isset($moduloCaptador)) {
+                                    echo $moduloCaptador;
+                                } else {
+                                    echo '1';
+                                }
                                 ?>';
         var pedirSonometro = '<?php
-                                       if (isset($pedirSonometro)) {
-                                           echo $pedirSonometro;
-                                       } else {
-                                           echo '0';
-                                       }
+                                if (isset($pedirSonometro)) {
+                                    echo $pedirSonometro;
+                                } else {
+                                    echo '0';
+                                }
                                 ?>';
         var salaEspera = '<?php
-                                       if (isset($salaEspera2)) {
-                                           echo $salaEspera2;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($salaEspera2)) {
+                                echo $salaEspera2;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var ipCAR = '<?php
-                                       if (isset($ipCAR)) {
-                                           echo $ipCAR;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                        if (isset($ipCAR)) {
+                            echo $ipCAR;
+                        } else {
+                            echo '0';
+                        }
+                        ?>';
         var eTh = '<?php
-                                       if (isset($eTh)) {
-                                           echo $eTh;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                    if (isset($eTh)) {
+                        echo $eTh;
+                    } else {
+                        echo '0';
+                    }
+                    ?>';
         var idCdaRUNT = '<?php
-                                       if (isset($idCdaRUNT)) {
-                                           echo $idCdaRUNT;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($idCdaRUNT)) {
+                                echo $idCdaRUNT;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var facturaCero = '<?php
-                                       if (isset($facturaCero)) {
-                                           echo $facturaCero;
-                                       } else {
-                                           echo '0';
-                                       }
-                                ?>';
+                            if (isset($facturaCero)) {
+                                echo $facturaCero;
+                            } else {
+                                echo '0';
+                            }
+                            ?>';
         var obligatorio2703 = '<?php
-                                       if (isset($obligatorio2703)) {
-                                           echo $obligatorio2703;
-                                       } else {
-                                           echo '0';
-                                       }
+                                if (isset($obligatorio2703)) {
+                                    echo $obligatorio2703;
+                                } else {
+                                    echo '0';
+                                }
                                 ?>';
         var verificarPin = '<?php
-                                       if (isset($verificarPinIndra)) {
-                                           echo $verificarPinIndra;
-                                       } else {
-                                           echo '1';
-                                       }
-                                ?>';
+                            if (isset($verificarPinIndra)) {
+                                echo $verificarPinIndra;
+                            } else {
+                                echo '1';
+                            }
+                            ?>';
+        var sicov2 = '<?php
+                        if (isset($sicov2)) {
+                            echo $sicov2;
+                        } else {
+                            echo '0';
+                        }
+                        ?>';
         var ipLocal = '<?php
-                                       echo base_url();
-                                ?>';
+                        echo base_url();
+                        ?>';
 
 
         var facturaActual;
 
 
-        $(document).ready(function () {
+        $(document).ready(function() {
             evalTh();
+            // Recaudo Colpatria (solo CI2): estado persistido en el servidor
+            if (activoSicov === '1' && sicov === 'CI2') {
+                $('#recaudoColpatria').show();
+                $.getJSON('<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/getRecaudoColpatria', function(r) {
+                    $('#chkRecaudoColpatria').prop('checked', r.activo === '1');
+                });
+                $('#chkRecaudoColpatria').on('change', function() {
+                    var chk = this;
+                    $.post('<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/setRecaudoColpatria', {
+                        activo: chk.checked ? '1' : '0'
+                    }, null, 'json').fail(function() {
+                        chk.checked = !chk.checked;
+                        alert('No se pudo guardar Recaudo Colpatria');
+                    });
+                });
+            }
             document.getElementById('aplicares2703').style.display = 'none';
             document.getElementById('aplicares2703').style.position = 'absolute';
             document.getElementById('autoregulado').style.display = 'none';
@@ -593,40 +773,577 @@
             document.getElementById('infoRes').style.display = 'none';
             document.getElementById('infoRes').style.position = 'absolute';
             let date = new Date()
-            if (localStorage.getItem("contador") == undefined || localStorage.getItem("contador") == "NAN" || localStorage.getItem("contador") == 0) {
+            if (localStorage.getItem("contador") == undefined || localStorage.getItem("contador") == "NAN" ||
+                localStorage.getItem("contador") == 0) {
                 localStorage.setItem("contador", 0);
             }
-            // let day = date.getDate()
-            // let month = date.getMonth() + 1
-            // let year = date.getFullYear()
+            inicializarOrdenPruebas();
 
-            // var hora = date.getHours();
-            // var min = date.getMinutes();
-            // var horaMinuto = `${hora}:${min}`;
-            // if (horaMinuto <= '07:00' && (localStorage.getItem("contador") !== null && localStorage.getItem("contador") !== 0)) {
-            //     // let fecha = "";
-            //     // if (month < 10) {
-            //     //     fecha = `${year}-0${month}-${day}`;
-            //     // } else {
-            //     //     fecha = `${year}-${month}-${day}`;
-            //     // }
-            //     // localStorage.setItem('fechaAnterior', fecha);
-            //     localStorage.setItem('contador', "0");
-            // }
+            // Asegura que el modal RTmecModal siempre pueda cerrarse,
+            // independientemente de si el plugin de modal de Bootstrap
+            // maneja o no el data-dismiss en ese momento.
+            $('#btn-close-modal-rtm, #btn-cancelar-modal-rtm').on('click', function() {
+                ocultarModalRTMec();
+            });
+
         });
-        var getNumFactura = function () {
+
+
+
+        // ============================================================
+        // ORDEN DE PRUEBAS (drag & drop persistente)
+        // ============================================================
+        const LS_KEY_ORDEN_PRUEBAS = 'ordenPruebasSicov';
+
+        // Orden por defecto (la primera vez que el cliente entra, o si limpia localStorage)
+        const ORDEN_PRUEBAS_DEFAULT = [
+            'luxometro', 'opacidad', 'gases', 'camara', 'taximetro',
+            'frenometro', 'visual', 'suspension', 'alineacion', 'sonometro'
+        ];
+
+        function cargarOrdenGuardado() {
+            const guardado = localStorage.getItem(LS_KEY_ORDEN_PRUEBAS);
+            if (!guardado) return ORDEN_PRUEBAS_DEFAULT;
+            try {
+                const arr = JSON.parse(guardado);
+                // Validación básica: que tenga los mismos ids que el default (por si se agrega/quita una prueba)
+                const valido = Array.isArray(arr) && ORDEN_PRUEBAS_DEFAULT.every(id => arr.includes(id));
+                return valido ? arr : ORDEN_PRUEBAS_DEFAULT;
+            } catch (e) {
+                return ORDEN_PRUEBAS_DEFAULT;
+            }
+        }
+
+        function aplicarOrdenALista(orden) {
+            const $lista = $('#listaPruebas');
+            orden.forEach(id => {
+                const $item = $lista.find(`li[data-id="${id}"]`);
+                $lista.append($item); // mover al final en el orden indicado
+            });
+        }
+
+        function inicializarOrdenPruebas() {
+            const orden = cargarOrdenGuardado();
+            aplicarOrdenALista(orden);
+            habilitarDragNativo();
+        }
+
+        function habilitarDragNativo() {
+            const lista = document.getElementById('listaPruebas');
+            let itemArrastrado = null;
+
+            lista.querySelectorAll('li').forEach(li => {
+                // el drag se activa solo tomando el ícono, para no chocar con el click del checkbox
+                const handle = li.querySelector('.fa-bars');
+                handle.style.cursor = 'move';
+
+                li.setAttribute('draggable', 'false'); // el <li> completo NO es arrastrable...
+                handle.addEventListener('mousedown', () => li.setAttribute('draggable', 'true'));
+                li.addEventListener('mouseup', () => li.setAttribute('draggable', 'false'));
+
+                li.addEventListener('dragstart', (e) => {
+                    itemArrastrado = li;
+                    e.dataTransfer.effectAllowed = 'move';
+                    li.style.opacity = '0.4';
+                });
+
+                li.addEventListener('dragend', () => {
+                    li.style.opacity = '1';
+                    li.setAttribute('draggable', 'false');
+                    guardarOrdenActual();
+                });
+
+                li.addEventListener('dragover', (e) => {
+                    e.preventDefault();
+                    const bounding = li.getBoundingClientRect();
+                    const offset = e.clientY - bounding.top;
+                    if (offset > bounding.height / 2) {
+                        li.after(itemArrastrado);
+                    } else {
+                        li.before(itemArrastrado);
+                    }
+                });
+            });
+        }
+
+
+        function guardarOrdenActual() {
+            const nuevoOrden = $('#listaPruebas li').map(function() {
+                return $(this).data('id');
+            }).get();
+            localStorage.setItem(LS_KEY_ORDEN_PRUEBAS, JSON.stringify(nuevoOrden));
+        }
+
+        const tipoPruebaMap = {
+            gases: {
+                tipoPruebaId: 1,
+                nombre: "GASES"
+            },
+            opacidad: {
+                tipoPruebaId: 1,
+                nombre: "GASES"
+            },
+
+            fas: {
+                tipoPruebaId: 2,
+                nombre: "FAS"
+            },
+
+            luxometro: {
+                tipoPruebaId: 3,
+                nombre: "LUCES"
+            },
+            taximetro: {
+                tipoPruebaId: 4,
+                nombre: "TAXIMETRO"
+            },
+            sonometro: {
+                tipoPruebaId: 5,
+                nombre: "RUIDOS"
+            },
+            visual: {
+                tipoPruebaId: 6,
+                nombre: "VISUAL"
+            },
+            frenometro: {
+                tipoPruebaId: 7,
+                nombre: "FRENOS"
+            },
+            alineacion: {
+                tipoPruebaId: 8,
+                nombre: "ALINEACION"
+            },
+            suspension: {
+                tipoPruebaId: 9,
+                nombre: "SUSPENSION"
+            },
+        };
+
+
+
+
+
+
+        //sicov 2.0
+
+        function mostrarToast(icono, titulo, mensaje, tiempo = 0) {
+            if (typeof Swal !== 'undefined') {
+                Swal.close();
+                // Forzar que el toast se renderice en el body
+                const Toast = Swal.mixin({
+                    toast: true,
+                    position: 'top-end',
+                    showConfirmButton: false,
+                    timer: tiempo,
+                    timerProgressBar: tiempo > 0,
+                    showCloseButton: true,
+                    // sin backdrop, sin target
+                    didOpen: (toast) => {
+                        Object.assign(toast.style, {
+                            marginTop: '60px',
+                            marginRight: '45px'
+                        });
+                        toast.addEventListener('mouseenter', Swal.stopTimer);
+                        toast.addEventListener('mouseleave', Swal.resumeTimer);
+                    }
+                });
+
+                Toast.fire({
+                    icon: icono,
+                    title: titulo,
+                    html: mensaje
+                });
+            } else {
+                console.log(`${icono.toUpperCase()}: ${titulo} - ${mensaje}`);
+                alert(`${titulo}: ${mensaje}`);
+            }
+        }
+
+        function mostrarLoading(mensaje = 'Procesando solicitud...') {
+            if (typeof Swal === 'undefined') {
+                console.log(`⏳ ${mensaje}`);
+                return;
+            }
+
+            Swal.close();
+
+            Swal.fire({
+                toast: true,
+                position: 'top-end',
+                title: mensaje,
+                icon: 'info',
+                showConfirmButton: false,
+                showCloseButton: false,
+                allowOutsideClick: false,
+                allowEscapeKey: false,
+                didOpen: (toast) => {
+                    Object.assign(toast.style, {
+                        marginTop: '60px',
+                        marginRight: '45px'
+                    });
+                    toast.addEventListener('mouseenter', Swal.stopTimer);
+                    toast.addEventListener('mouseleave', Swal.resumeTimer);
+                }
+            });
+        }
+
+        function cerrarLoading() {
+            if (typeof Swal !== 'undefined') {
+                Swal.close();
+            }
+        }
+
+        /**
+         * Muestra un toast de éxito
+         */
+        function mostrarExito(titulo, mensaje, tiempo = 0) {
+            mostrarToast('success', titulo, mensaje, tiempo);
+        }
+
+        /**
+         * Muestra un toast de error
+         */
+        function mostrarError(titulo, mensaje, tiempo = 0) {
+            mostrarToast('error', titulo, mensaje, tiempo);
+        }
+
+
+
+        // ============================================================
+        // 1. LOGIN SICOV V2
+        // ============================================================
+
+        const API_BASE = '<?php echo base_url(); ?>index.php/oficina/indra/Cindra';
+        async function loginSicovV2() {
+            try {
+                const response = await fetch(`${API_BASE}/loginsicov2`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({})
+                });
+
+                const data = await response.json();
+
+                if (data.success && data.data) {
+                    // Guardar token en localStorage
+                    localStorage.setItem('sicov_access_token', data.data.access_token);
+                    localStorage.setItem('sicov_refresh_token', data.data.refresh_token);
+                    localStorage.setItem('sicov_expires_in', data.data.expires_in);
+                    // mostrarExito('', 'Login sicov exitoso', 2000)
+                    console.log('✅ Login exitoso');
+                    return data;
+                } else {
+                    mostrarError('Error login sicov', data.error, 0);
+                    throw new Error(data.error || 'Error en login');
+                }
+            } catch (error) {
+                console.error('❌ Error en login:', error);
+                mostrarError('Error en login de sicov', '', 0);
+                throw error;
+            }
+        }
+
+        // ============================================================
+        // 1.1 REFRESH TOKEN
+        // ============================================================
+        async function refreshSicovToken() {
+            try {
+                const refreshToken = localStorage.getItem('sicov_refresh_token');
+
+                if (!refreshToken) {
+                    console.warn('⚠️ No hay refresh token disponible');
+                    return false;
+                }
+
+                console.log('🔄 Renovando token...');
+
+                const response = await fetch(`${API_BASE}/refresh_token`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        refresh_token: refreshToken
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.success && data.data) {
+                    // Actualizar tokens en localStorage
+                    localStorage.setItem('sicov_access_token', data.data.access_token);
+                    localStorage.setItem('sicov_refresh_token', data.data.refresh_token);
+                    localStorage.setItem('sicov_expires_in', data.data.expires_in);
+                    localStorage.setItem('sicov_token_timestamp', Date.now().toString());
+
+                    console.log('✅ Token renovado exitosamente');
+                    return true;
+                } else {
+                    console.error('❌ Error al renovar token:', data);
+                    mostrarError('❌ Error al renovar token', data.error, 0);
+                    $("#btn-close-modal-rtm").click();
+                    limpiarSesionSicov();
+                    return false;
+                }
+            } catch (error) {
+                console.error('❌ Error en refresh token:', error);
+                mostrarError('error', '❌ Error en refresh token, recargue la pagina por favor' + error, 0);
+                $("#btn-close-modal-rtm").click();
+                limpiarSesionSicov();
+                return false;
+            }
+        }
+
+
+        // ============================================================
+        // 1.2 VERIFICAR Y RENOVAR TOKEN AUTOMÁTICAMENTE
+        // ============================================================
+        async function verificarTokenSicov() {
+            const accessToken = localStorage.getItem('sicov_access_token');
+            const expiresIn = localStorage.getItem('sicov_expires_in');
+            const tokenTimestamp = localStorage.getItem('sicov_token_timestamp');
+
+            if (!accessToken) {
+                console.log('🔑 No hay token, iniciando login...');
+                await loginSicovV2();
+                return true;
+            }
+
+            // Si no hay timestamp, asumir que expiró
+            if (!tokenTimestamp) {
+                // console.log('🔄 Token sin timestamp, renovando...');
+                const renovado = await refreshSicovToken();
+                return renovado;
+            }
+
+            // Calcular tiempo restante
+            const elapsed = (Date.now() - parseInt(tokenTimestamp)) / 1000; // segundos
+            const expiresInSeconds = parseInt(expiresIn) || 3600;
+            const remaining = expiresInSeconds - elapsed;
+
+            console.log(`⏱️ Tiempo restante del token: ${Math.floor(remaining / 60)} minutos`);
+
+            // Si queda menos de 5 minutos, renovar
+            if (remaining < 300) {
+                // console.log('🔄 Token próximo a expirar, renovando...');
+                const renovado = await refreshSicovToken();
+                return renovado;
+            }
+
+            return true;
+        }
+
+        // ============================================================
+        // 1.3 OBTENER TOKEN CON VERIFICACIÓN AUTOMÁTICA
+        // ============================================================
+        async function getSicovToken() {
+            mostrarLoading('Verificando token sicov por favor espere...');
+            const tokenValid = await verificarTokenSicov();
+            if (!tokenValid) {
+                await loginSicovV2();
+            }
+            cerrarLoading();
+            return localStorage.getItem('sicov_access_token');
+        }
+
+        // ============================================================
+        // 2 ONTENERINFORMACION DEL PIN
+        // ============================================================
+
+        async function obtenerInfoPin(placa) {
+            mostrarLoading('Obteniendo información del pin por favor espere...');
+            // Indra puede tardar en responder la primera consulta; se avisa para que no se repita el proceso
+            const avisoLento = setTimeout(function() {
+                mostrarLoading('Indra está respondiendo lento, reintentando automáticamente. Por favor espere...');
+            }, 15000);
+            try {
+                const response = await fetch(`${API_BASE}/obtenerInfoPin`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        token: localStorage.getItem('sicov_access_token'),
+                        placa: placa
+                    })
+                });
+
+                const data = await response.json();
+                clearTimeout(avisoLento);
+                cerrarLoading();
+                if (data.success && data.data) {
+                    if (data.data.datos.pin.inspeccionId !== null && data.data.datos.pin.inspeccionId !== undefined) {
+                        localStorage.setItem("inspeccionId", data.data.datos.pin.inspeccionId)
+                    } else {
+                        mostrarError("Error", "No se encontro el id de inspeccion, recargue la pagina he intente de nuevo, de persistir comuniquese con soporte.", 0)
+                    }
+
+                    return true;
+                } else {
+                    console.error('❌ Error en obtener info pin:', data, 0);
+                    if (data.error && typeof data.error === 'object') {
+                        mostrarError("Respuesta sicov: " + data.error.codigoError, data.error.descripcion + "<br>" + data.mensaje, 0);
+                    } else {
+                        // Fallo de conexión/timeout (el servidor ya agotó los reintentos)
+                        mostrarError("Sicov Indra no respondió", (data.mensaje || '') + (data.intentos ? " (" + data.intentos + " intentos)" : '') + "<br>Intente nuevamente en unos segundos.", 0);
+                    }
+                    $("#btn-close-modal-rtm").click();
+                    return false;
+                }
+            } catch (error) {
+                clearTimeout(avisoLento);
+                cerrarLoading();
+                mostrarError('Error', 'No se pudo obtener la información del pin, realice el proceso de nuevo, de persistir comuniquese con soporte.', 0);
+                console.error('❌ Error en obtener info pin cathc:', error);
+                $("#btn-close-modal-rtm").click();
+                return false;
+            }
+        }
+
+
+        function limpiarSesionSicov() {
+            localStorage.removeItem('sicov_access_token');
+            localStorage.removeItem('sicov_refresh_token');
+            localStorage.removeItem('sicov_expires_in');
+            localStorage.removeItem('sicov_token_timestamp');
+            console.log('🧹 Sesión SICOV limpiada');
+        }
+
+        // ============================================================
+        // SICOV CI2 (spec 08): login propio, claves de localStorage propias
+        // ============================================================
+
+        const API_BASE_CI2 = '<?php echo base_url(); ?>index.php/oficina/ci2/Cci2';
+
+        async function loginSicovCi2() {
+            try {
+                const response = await fetch(`${API_BASE_CI2}/loginsicov2`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({})
+                });
+
+                const data = await response.json();
+
+                if (data.success && data.data && data.data.access_token) {
+                    localStorage.setItem('sicov_ci2_access_token', data.data.access_token);
+                    localStorage.setItem('sicov_ci2_expires_in', data.data.expires_in);
+                    localStorage.setItem('sicov_ci2_token_timestamp', Date.now().toString());
+                    console.log('✅ Login CI2 exitoso');
+                    return data;
+                }
+                const err = new Error(data.error || 'Error en login CI2');
+                err.mostrado = true;
+                console.error('❌ Respuesta login CI2:', data);
+                mostrarError('Error login sicov CI2', (data.mensaje || data.error || '') + (data.respuesta_cruda ? '<br>' + data.respuesta_cruda : ''), 0);
+                throw err;
+            } catch (error) {
+                console.error('❌ Error en login CI2:', error);
+                if (!error.mostrado) {
+                    mostrarError('Error login sicov CI2', 'No se pudo conectar con el servidor: ' + error.message, 0);
+                    error.mostrado = true;
+                }
+                throw error;
+            }
+        }
+
+        // Devuelve el token vigente de CI2 (reutiliza el guardado si le quedan >= 5 min,
+        // si no vuelve a hacer login: la spec 07 no define refresh). Devuelve null si falla.
+        async function getSicovTokenCi2() {
+            mostrarLoading('Verificando token sicov por favor espere...');
+            try {
+                const accessToken = localStorage.getItem('sicov_ci2_access_token');
+                const timestamp = parseInt(localStorage.getItem('sicov_ci2_token_timestamp'));
+                const expiresIn = parseInt(localStorage.getItem('sicov_ci2_expires_in')) || 0;
+                const vigente = accessToken && timestamp &&
+                    (expiresIn - (Date.now() - timestamp) / 1000) >= 300;
+
+                if (!vigente) {
+                    await loginSicovCi2();
+                }
+                cerrarLoading();
+                return localStorage.getItem('sicov_ci2_access_token');
+            } catch (error) {
+                // No se cierra el loading: mostrarError() ya lo reemplazó por el toast del error
+                return null;
+            }
+        }
+
+        // Abre la inspección en SICOV v2 (Cci2/armar_inicio_rtm -> borde inspeccion/inicio). Guarda el
+        // inspeccionId devuelto (uuid-placa) en localStorage.inspeccionId, tal cual, y devuelve true; si falla muestra el error y devuelve false.
+        async function inicioRtmCi2(placa) {
+            mostrarLoading('Abriendo inspección en SICOV por favor espere...');
+            try {
+                const token = await getSicovTokenCi2();
+                if (!token) {
+                    return false;
+                }
+                mostrarLoading('Abriendo inspección en SICOV por favor espere...');
+                const response = await fetch(`${API_BASE_CI2}/armar_inicio_rtm`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        token: token,
+                        placa: placa,
+                        pistaId: localStorage.getItem('lineaInspeccionSeleccionada'),
+                        numeroPin: $('#pin_').val()
+                    })
+                });
+                const data = await response.json();
+                const idInspeccion = data.data ? (data.data.idInspeccion ?? data.data.inspeccionId) : null;
+
+                if (data.success && idInspeccion) {
+                    localStorage.setItem('inspeccionId', idInspeccion);
+                    cerrarLoading();
+                    return true;
+                }
+                console.error('❌ Respuesta inicio RTM CI2:', data);
+
+                let detalle = data.mensaje || data.error || 'No se recibió el idInspeccion.';
+                if (Array.isArray(data.validationErrors) && data.validationErrors.length) {
+                    detalle += '<br>' + data.validationErrors.map(e => (e.campo || e.nombre || '') + ' ' + (e.motivo || e.mensaje || e.detalle || '')).join('<br>');
+                }
+                if (data.respuesta_cruda) {
+                    detalle += '<br>' + data.respuesta_cruda;
+                }
+                mostrarError('Error al abrir la inspección en SICOV', detalle, 0);
+                return false;
+            } catch (error) {
+                console.error('❌ Error en inicio RTM CI2:', error);
+                mostrarError('Error', 'No se pudo abrir la inspección en SICOV: ' + error.message, 0);
+                return false;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+        //////////////////////////////////////////////////////////////////////////////////////////////////
+        var getNumFactura = function() {
             $.ajax({
                 url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/getNumFactura',
                 type: 'post',
                 async: false,
-                success: function (numFactura) {
+                success: function(numFactura) {
                     $('#noFactura').val(numFactura);
                     facturaActual = parseInt(numFactura) - 1;
                 }
             });
         };
-
-        var consultar = function () {
+        var ifRemolque = false;
+        var consultar = function() {
             unChekedAll();
             var placa = $("#placa").val();
             if (placa !== '') {
@@ -637,9 +1354,11 @@
                     url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/consultar',
                     data: data,
                     type: 'post',
-                    success: function (rta) {
-                        //                        console.log(rta);
+                    success: function(rta) {
                         document.getElementById("resulVehiculo").innerHTML = rta;
+                        if (rta.includes("REMOLQUE") || rta.includes("SEMIREMOLQUE")) {
+                            ifRemolque = true;
+                        }
                     }
                 });
             }
@@ -649,7 +1368,7 @@
         var tipoTipoInspeccion;
         var reinspeccion;
 
-        var evalTh = function () {
+        var evalTh = function() {
             //        alert(eTh);
             if (eTh !== "0") {
                 //                $("#RTmecModal").hide();
@@ -663,7 +1382,7 @@
             }
         };
 
-        var configurar2703 = function () {
+        var configurar2703 = function() {
             const date1 = Date.parse('2024-06-01');
             const date2 = Date.now();
             //            console.log(vehiculo);
@@ -677,11 +1396,11 @@
                 document.getElementById('infoRes').style.display = 'none';
                 document.getElementById('infoRes').style.position = 'absolute';
                 if (vehiculo.idtipocombustible === '1') {
-                    document.getElementById('aplicares2703').style.display = 'block';
+                    document.getElementById('aplicares2703').style.display = 'table-row';
                     document.getElementById('aplicares2703').style.position = 'relative';
-                    document.getElementById('autoregulado').style.display = 'block';
+                    document.getElementById('autoregulado').style.display = 'table-row';
                     document.getElementById('autoregulado').style.position = 'relative';
-                    document.getElementById('infoRes').style.display = 'block';
+                    document.getElementById('infoRes').style.display = 'table-row';
                     document.getElementById('infoRes').style.position = 'relative';
                     document.getElementById('chkAplicaRes2703').checked = false;
                     document.getElementById('chkAutoregulado').checked = false;
@@ -696,152 +1415,460 @@
                 }
             }
         };
-        var chkAutoregulado = function (value) {
+        var chkAutoregulado = function(value) {
             if (value)
                 document.getElementById('chkAplicaRes2703').checked = true;
         };
 
 
-        var asignarRTMec1ra = function (e) {
-            mostrarComponente();
-            $('#titulo_').text("REVISION TECNICOMECANICA");
-            tipoTipoInspeccion = 'RTMec';
-            reinspeccion = '0';
-            idhojapruebas = '';
-            var placa = e.title.toString().replace("A-", "");
-            var data = {
-                numero_placa: e.title
-            };
-            $.ajax({
-                url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec1ra',
-                data: data,
-                type: 'post',
-                success: function (r) {
+        // var asignarRTMec1ra = async function(e) {
+        //     Swal.close();
+        //     try {
+        //         if (sicov2 == "1") {
+        //             let response = await getSicovToken()
+        //         }
+        //         // console.log("response:", response)
+        //         mostrarComponente();
+        //         // console.log('response: ', response)
+        //         if (response && response !== "" && response !== null && response !== false) {
+        //             var placa = e.title.toString().replace("A-", "");
+        //             let responsepin = await obtenerInfoPin(placa);
+        //             $('#titulo_').text("REVISION TECNICOMECANICA");
+        //             tipoTipoInspeccion = 'RTMec';
+        //             reinspeccion = '0';
+        //             idhojapruebas = '';
 
-                    var v = JSON.parse(r);
+        //             var data = {
+        //                 numero_placa: e.title
+        //             };
+        //             $.ajax({
+        //                 url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec1ra',
+        //                 data: data,
+        //                 type: 'post',
+        //                 success: function(r) {
 
-                    vehiculo = new Object();
-                    vehiculo = v;
-                    configurar2703();
+        //                     var v = JSON.parse(r);
 
-                    if ($('#libre-' + vehiculo.numero_placa).val() !== 'Prueba libre') {
-                        setMensaje('El vehículo con placa ' + vehiculo.numero_placa + ' se encuentra actualmente en proceso de prueba libre y no se le puede asignar un tipo de inspección diferente', '');
-                        ocultarComponente();
-                    } else {
-                        setMensaje('PRIMERA VEZ PARA ' + vehiculo.numero_placa, '');
-                        if (v.tipo_vehiculo === 'Liviano') {
-                            $('#costo').val(valorRtmecLiviano);
-                            setLiviano();
-                        } else if (v.tipo_vehiculo === 'Moto') {
-                            $('#costo').val(valorRtmecMoto);
-                            setMoto();
-                        } else {
-                            $('#costo').val(valorRtmecPesado);
-                            setPesado();
-                        }
-                        if (facturacion === '0') {
-                            document.getElementById('facturacion').style.display = 'none';
-                            document.getElementById('facturacion').style.position = 'absolute';
-                        }
-                        if (moduloPrerevision === '0') {
-                            document.getElementById('moduloPrerevision').style.display = 'none';
-                            document.getElementById('moduloPrerevision').style.position = 'absolute';
-                        }
+        //                     vehiculo = new Object();
+        //                     vehiculo = v;
+        //                     configurar2703();
 
-                        if (activoSicov === '1' && sicov === 'CI2') {
-                        } else {
-                            document.getElementById('pinQuemado').style.display = 'none';
-                            document.getElementById('pinQuemado').style.position = 'absolute';
-                            document.getElementById('pin').style.display = 'none';
-                            document.getElementById('pin').style.position = 'absolute';
-                        }
-                        if (asignarNoFactura === '1') {
-                            getNumFactura();
-                        }
-                    }
+        //                     if ($('#libre-' + vehiculo.numero_placa).val() !== 'Prueba libre') {
+        //                         setMensaje('El vehículo con placa ' + vehiculo.numero_placa +
+        //                             ' se encuentra actualmente en proceso de prueba libre y no se le puede asignar un tipo de inspección diferente',
+        //                             '');
+        //                         ocultarComponente();
+        //                     } else {
+        //                         setMensaje('PRIMERA VEZ PARA ' + vehiculo.numero_placa, '');
+        //                         if (v.tipo_vehiculo === 'Liviano') {
+        //                             $('#costo').val(valorRtmecLiviano);
+        //                             setLiviano();
+        //                         } else if (v.tipo_vehiculo === 'Moto') {
+        //                             $('#costo').val(valorRtmecMoto);
+        //                             setMoto();
+        //                         } else {
+        //                             $('#costo').val(valorRtmecPesado);
+        //                             setPesado();
+        //                         }
+        //                         if (facturacion === '0') {
+        //                             document.getElementById('facturacion').style.display = 'none';
+        //                             document.getElementById('facturacion').style.position = 'absolute';
+        //                         }
+        //                         if (moduloPrerevision === '0') {
+        //                             document.getElementById('moduloPrerevision').style.display = 'none';
+        //                             document.getElementById('moduloPrerevision').style.position = 'absolute';
+        //                         }
 
+        //                         if (activoSicov === '1' && sicov === 'CI2') {
+
+        //                         } else {
+        //                             document.getElementById('pinQuemado').style.display = 'none';
+        //                             document.getElementById('pinQuemado').style.position = 'absolute';
+        //                             document.getElementById('pin').style.display = 'none';
+        //                             document.getElementById('pin').style.position = 'absolute';
+        //                         }
+        //                         if (asignarNoFactura === '1') {
+        //                             getNumFactura();
+        //                         }
+        //                     }
+
+        //                 }
+        //             });
+        //         }
+        //     } catch (error) {
+        //         mostrarError('Error en token', 'Error al obtener el token de sicov:' + error, 0);
+        //     }
+
+        // };
+
+        function mostrarModalRTMec() {
+            var $modal = $('#RTmecModal');
+            if (typeof $modal.modal === 'function') {
+                $modal.modal('show');
+            } else {
+                // Bootstrap JS modal plugin no disponible: alternar manualmente las clases
+                $modal.addClass('show').css('display', 'block').attr('aria-modal', 'true').removeAttr(
+                    'aria-hidden');
+                $('body').addClass('modal-open');
+                if ($('.modal-backdrop').length === 0) {
+                    $('<div class="modal-backdrop fade show"></div>').appendTo('body');
+                }
+            }
+        }
+
+        function ocultarModalRTMec() {
+            var $modal = $('#RTmecModal');
+            if (typeof $modal.modal === 'function') {
+                $modal.modal('hide');
+            } else {
+                $modal.removeClass('show').css('display', 'none').attr('aria-hidden', 'true').removeAttr(
+                    'aria-modal');
+                $('body').removeClass('modal-open');
+                $('.modal-backdrop').remove();
+            }
+        }
+
+        var avisarRechazoPendiente = function(e) {
+            var placa = e.title;
+            var hoja = e.getAttribute('data-hoja');
+            Swal.fire({
+                title: 'Rechazo pendiente de envío',
+                html: 'La placa <b>' + placa + '</b> fue rechazada (inspección del <b>' + e.getAttribute('data-fecha') +
+                    '</b>, hoja ' + hoja + ') y falta el envío del consecutivo RUNT.<br><br>¿Viene por reinspección?',
+                icon: 'warning',
+                showDenyButton: true,
+                showCancelButton: true,
+                confirmButtonText: 'Sí, es reinspección',
+                denyButtonText: 'No, es inspección nueva',
+                cancelButtonText: 'Cancelar'
+            }).then(function(r) {
+                if (r.isConfirmed) {
+                    var error = function() {
+                        Swal.fire({
+                            icon: 'error',
+                            text: 'No se pudo colocar la placa en el visor.'
+                        });
+                    };
+                    $.post('<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/restaurarEnVisor', {
+                        idhojapruebas: hoja
+                    }).done(function(rta) {
+                        if ($.trim(rta) !== '1') {
+                            error();
+                            return;
+                        }
+                        Swal.fire({
+                            icon: 'success',
+                            html: 'La placa <b>' + placa + '</b> quedó en el visor, tabla <b>Rechazado para consecutivo</b>. Envíela y después le aparecerá <b>Segunda vez</b>.'
+                        });
+                    }).fail(error);
+                } else if (r.isDenied) {
+                    $.post('<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/omitirRechazoPendiente', {
+                        placa: placa,
+                        idhojapruebas: hoja
+                    });
+                    asignarRTMec1ra(document.getElementById('rtmec-' + placa));
                 }
             });
+        };
+
+        var asignarRTMec1ra = async function(e) {
+            Swal.close();
+            try {
+                var response = true;
+                var responsepin = null;
+                var placa = e.title.toString().replace("A-", "");
+
+                if (sicov2 == "1" && sicov === "INDRA") {
+                    response = await getSicovToken();
+                    responsepin = await obtenerInfoPin(placa);
+                }
+
+                // SICOV CI2 (spec 08): token propio; el error ya lo muestra loginSicovCi2()
+                if (sicov2 == "1" && sicov === "CI2") {
+                    var tokenCi2 = await getSicovTokenCi2();
+                    if (!tokenCi2) {
+                        return;
+                    }
+                }
+
+                if (!response || response === "" || response === null || response === false) {
+                    mostrarError('Error en token', 'No se pudo validar el token de sicov, intente nuevamente.', 0);
+                    return;
+                }
+                if (sicov2 == "1" && sicov === "INDRA" && responsepin !== true) {
+                    // El error ya fue mostrado al cliente dentro de obtenerInfoPin
+                    return;
+                }
+
+                mostrarModalRTMec();
+                mostrarComponente();
+
+                $('#titulo_').text("REVISION TECNICOMECANICA");
+                tipoTipoInspeccion = 'RTMec';
+                reinspeccion = '0';
+                idhojapruebas = '';
+
+                var data = {
+                    numero_placa: e.title
+                };
+                $.ajax({
+                    url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec1ra',
+                    data: data,
+                    type: 'post',
+                    success: function(r) {
+
+                        var v = JSON.parse(r);
+
+                        vehiculo = new Object();
+                        vehiculo = v;
+                        // console.log(vehiculo)
+                        configurar2703();
+
+                        if ($('#libre-' + vehiculo.numero_placa).val() !== 'Prueba libre') {
+                            setMensaje('El vehículo con placa ' + vehiculo.numero_placa +
+                                ' se encuentra actualmente en proceso de prueba libre y no se le puede asignar un tipo de inspección diferente',
+                                '');
+                            ocultarComponente();
+                        } else {
+                            setMensaje('PRIMERA VEZ PARA ' + vehiculo.numero_placa, '');
+                            if (v.tipo_vehiculo === 'Liviano') {
+                                $('#costo').val(valorRtmecLiviano);
+                                setLiviano();
+                            } else if (v.tipo_vehiculo === 'Moto') {
+                                $('#costo').val(valorRtmecMoto);
+                                setMoto();
+                            } else {
+                                $('#costo').val(valorRtmecPesado);
+                                setPesado();
+                            }
+                            if (facturacion === '0') {
+                                document.getElementById('facturacion').style.display = 'none';
+                                document.getElementById('facturacion').style.position = 'absolute';
+                            }
+                            if (moduloPrerevision === '0') {
+                                document.getElementById('moduloPrerevision').style.display = 'none';
+                                document.getElementById('moduloPrerevision').style.position = 'absolute';
+                            }
+
+                            if (activoSicov === '1' && sicov === 'CI2') {
+
+                            } else {
+                                document.getElementById('pinQuemado').style.display = 'none';
+                                document.getElementById('pinQuemado').style.position = 'absolute';
+                                document.getElementById('pin').style.display = 'none';
+                                document.getElementById('pin').style.position = 'absolute';
+                            }
+                            if (asignarNoFactura === '1') {
+                                getNumFactura();
+                            }
+                        }
+
+                    },
+                    error: function(xhr, status, error) {
+                        mostrarError('Error', 'No se pudo obtener la información del vehículo, intente nuevamente. ' + error, 0);
+                        ocultarModalRTMec();
+                    }
+                });
+            } catch (error) {
+                mostrarError('Error en token', 'Error al obtener el token de sicov:' + error, 0);
+            }
         };
         var idhojapruebas;
 
-        var asignarRTMec2da = function (placa, idhojatrabajo) {
-            mostrarComponente();
-            $('#titulo_').text("REVISION TECNICOMECANICA");
-            tipoTipoInspeccion = 'RTMec';
-            reinspeccion = '1';
-            idhojapruebas = idhojatrabajo;
-            var data = {
-                numero_placa: placa,
-                idhojapruebas: idhojatrabajo
-            };
-            $.ajax({
-                url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec2da',
-                data: data,
-                type: 'post',
-                success: function (r) {
-                    var dat = JSON.parse(r);
-                    vehiculo = new Object();
-                    vehiculo = dat.vehiculo;
-                    configurar2703();
-                    if ($('#libre-' + vehiculo.numero_placa).val() !== 'Prueba libre') {
-                        setMensaje('El vehículo con placa ' + vehiculo.numero_placa + ' se encuentra actualmente en proceso de prueba libre y no se le puede asignar un tipo de inspección diferente', '');
-                        ocultarComponente();
-                    } else {
-                        setMensaje('SEGUNDA VEZ PARA ' + vehiculo.numero_placa, '');
-                        document.getElementById('facturacion').style.display = 'none';
-                        document.getElementById('facturacion').style.position = 'absolute';
-                        if (moduloPrerevision === '0') {
-                            document.getElementById('moduloPrerevision').style.display = 'none';
-                            document.getElementById('moduloPrerevision').style.position = 'absolute';
-                        }
-                        if (activoSicov === '1' && sicov === 'CI2') {
-                            $('#pin_').val(dat.pruebas[0].pin);
-                        } else {
-                            document.getElementById('pinQuemado').style.display = 'none';
-                            document.getElementById('pinQuemado').style.position = 'absolute';
-                            document.getElementById('pin').style.display = 'none';
-                            document.getElementById('pin').style.position = 'absolute';
+        // var asignarRTMec2da = async function(placa, idhojatrabajo) {
+        //     Swal.close()
+        //     try {
+        //         let respose = await getSicovToken();
+        //         if (response && response !== "" && response !== null && response !== false) {
+        //             mostrarComponente();
+        //             $('#titulo_').text("REVISION TECNICOMECANICA");
+        //             tipoTipoInspeccion = 'RTMec';
+        //             reinspeccion = '1';
+        //             idhojapruebas = idhojatrabajo;
+        //             var data = {
+        //                 numero_placa: placa,
+        //                 idhojapruebas: idhojatrabajo
+        //             };
+        //             $.ajax({
+        //                 url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec2da',
+        //                 data: data,
+        //                 type: 'post',
+        //                 success: function(r) {
+        //                     var dat = JSON.parse(r);
+        //                     vehiculo = new Object();
+        //                     vehiculo = dat.vehiculo;
+        //                     configurar2703();
+        //                     if ($('#libre-' + vehiculo.numero_placa).val() !== 'Prueba libre') {
+        //                         setMensaje('El vehículo con placa ' + vehiculo.numero_placa +
+        //                             ' se encuentra actualmente en proceso de prueba libre y no se le puede asignar un tipo de inspección diferente',
+        //                             '');
+        //                         ocultarComponente();
+        //                     } else {
+        //                         setMensaje('SEGUNDA VEZ PARA ' + vehiculo.numero_placa, '');
+        //                         document.getElementById('facturacion').style.display = 'none';
+        //                         document.getElementById('facturacion').style.position = 'absolute';
+        //                         if (moduloPrerevision === '0') {
+        //                             document.getElementById('moduloPrerevision').style.display = 'none';
+        //                             document.getElementById('moduloPrerevision').style.position = 'absolute';
+        //                         }
+        //                         if (activoSicov === '1' && sicov === 'CI2') {
+        //                             $('#pin_').val(dat.pruebas[0].pin);
+        //                         } else {
+        //                             document.getElementById('pinQuemado').style.display = 'none';
+        //                             document.getElementById('pinQuemado').style.position = 'absolute';
+        //                             document.getElementById('pin').style.display = 'none';
+        //                             document.getElementById('pin').style.position = 'absolute';
 
-                        }
-                        dat.pruebas[0].camara = '1';
-                        dat.pruebas[0].visual = '1';
-                        setPrueba("luxometro", dat.pruebas[0].luxometro);
-                        setPrueba("opacidad", dat.pruebas[0].opacidad);
-                        setPrueba("gases", dat.pruebas[0].gases);
-                        setPrueba("sonometro", dat.pruebas[0].sonometro);
-                        setPrueba("camara", dat.pruebas[0].camara);
-                        setPrueba("taximetro", dat.pruebas[0].taximetro);
-                        setPrueba("frenometro", dat.pruebas[0].frenometro);
-                        setPrueba("visual", dat.pruebas[0].visual);
-                        setPrueba("suspension", dat.pruebas[0].suspension);
-                        setPrueba("alineacion", dat.pruebas[0].alineacion);
+        //                         }
+        //                         dat.pruebas[0].camara = '1';
+        //                         dat.pruebas[0].visual = '1';
+        //                         setPrueba("luxometro", dat.pruebas[0].luxometro);
+        //                         setPrueba("opacidad", dat.pruebas[0].opacidad);
+        //                         setPrueba("gases", dat.pruebas[0].gases);
+        //                         setPrueba("sonometro", dat.pruebas[0].sonometro);
+        //                         setPrueba("camara", dat.pruebas[0].camara);
+        //                         setPrueba("taximetro", dat.pruebas[0].taximetro);
+        //                         setPrueba("frenometro", dat.pruebas[0].frenometro);
+        //                         setPrueba("visual", dat.pruebas[0].visual);
+        //                         setPrueba("suspension", dat.pruebas[0].suspension);
+        //                         setPrueba("alineacion", dat.pruebas[0].alineacion);
+        //                     }
+        //                 }
+        //             });
+        //         }
+        //     } catch (error) {
+        //         mostrarError('Error en token', 'Error al obtener el token de sicov:', error, 20000);
+        //     }
+
+        // };
+
+        var asignarRTMec2da = async function(placa, idhojatrabajo) {
+            Swal.close();
+            try {
+                var response = true;
+                var responsepin = null;
+
+                if (sicov2 == "1" && sicov === "INDRA") {
+                    response = await getSicovToken();
+                    responsepin = await obtenerInfoPin(placa);
+                }
+
+                // SICOV CI2 (spec 08): token propio; el error ya lo muestra loginSicovCi2()
+                if (sicov2 == "1" && sicov === "CI2") {
+                    var tokenCi2 = await getSicovTokenCi2();
+                    if (!tokenCi2) {
+                        return;
                     }
                 }
-            });
+
+                if (!response || response === "" || response === null || response === false) {
+                    mostrarError('Error en token', 'No se pudo validar el token de sicov, intente nuevamente.', 0);
+                    return;
+                }
+                if (sicov2 == "1" && sicov === "INDRA" && responsepin !== true) {
+                    // El error ya fue mostrado al cliente dentro de obtenerInfoPin
+                    return;
+                }
+
+                mostrarModalRTMec();
+                mostrarComponente();
+                $('#titulo_').text("REVISION TECNICOMECANICA");
+                tipoTipoInspeccion = 'RTMec';
+                reinspeccion = '1';
+                idhojapruebas = idhojatrabajo;
+                var data = {
+                    numero_placa: placa,
+                    idhojapruebas: idhojatrabajo
+                };
+                $.ajax({
+                    url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec2da',
+                    data: data,
+                    type: 'post',
+                    success: function(r) {
+                        var dat = JSON.parse(r);
+                        vehiculo = new Object();
+                        vehiculo = dat.vehiculo;
+                        configurar2703();
+                        if ($('#libre-' + vehiculo.numero_placa).val() !== 'Prueba libre') {
+                            setMensaje('El vehículo con placa ' + vehiculo.numero_placa +
+                                ' se encuentra actualmente en proceso de prueba libre y no se le puede asignar un tipo de inspección diferente',
+                                '');
+                            ocultarComponente();
+                        } else {
+                            setMensaje('SEGUNDA VEZ PARA ' + vehiculo.numero_placa, '');
+                            document.getElementById('facturacion').style.display = 'none';
+                            document.getElementById('facturacion').style.position = 'absolute';
+                            if (moduloPrerevision === '0') {
+                                document.getElementById('moduloPrerevision').style.display = 'none';
+                                document.getElementById('moduloPrerevision').style.position = 'absolute';
+                            }
+                            if (activoSicov === '1' && sicov === 'CI2') {
+                                $('#pin_').val(dat.pruebas[0].pin);
+                            } else {
+                                document.getElementById('pinQuemado').style.display = 'none';
+                                document.getElementById('pinQuemado').style.position = 'absolute';
+                                document.getElementById('pin').style.display = 'none';
+                                document.getElementById('pin').style.position = 'absolute';
+                            }
+                            dat.pruebas[0].camara = '1';
+                            dat.pruebas[0].visual = '1';
+                            // Reinspección: las pruebas a repetir ('1') quedan marcadas y bloqueadas
+                            // (obligatorias); las demás quedan desmarcadas y deshabilitadas.
+                            ['luxometro', 'opacidad', 'gases', 'sonometro', 'camara', 'taximetro',
+                                'frenometro', 'visual', 'suspension', 'alineacion'
+                            ].forEach(function(prueba) {
+                                var obligatoria = String(dat.pruebas[0][prueba]) === '1';
+                                checkComponente(prueba, obligatoria);
+                                habilitarComponente(prueba, false);
+                                // solo se muestran las pruebas que se deben repetir
+                                var li = document.getElementById(prueba).closest('li');
+                                if (li) {
+                                    li.style.display = obligatoria ? 'flex' : 'none';
+                                }
+                            });
+                        }
+                    },
+                    error: function(xhr, status, error) {
+                        mostrarError('Error', 'No se pudo obtener la información del vehículo, intente nuevamente. ' + error, 0);
+                        ocultarModalRTMec();
+                    }
+                });
+            } catch (error) {
+                mostrarError('Error en token', 'Error al obtener el token de sicov:' + error, 0);
+            }
         };
 
 
-        var mostrarComponente = function () {
+        var mostrarComponente = function() {
             var btnAsignar = document.getElementById("btnAsignar");
             btnAsignar.disabled = false;
-            document.getElementById('facturacion').style.display = 'block';
-            document.getElementById('facturacion').style.position = 'relative';
-            document.getElementById('pinQuemado').style.display = 'block';
-            document.getElementById('pinQuemado').style.position = 'relative';
-            document.getElementById('pin').style.display = 'block';
-            document.getElementById('pin').style.position = 'relative';
-            document.getElementById('moduloPrerevision').style.display = 'block';
-            document.getElementById('moduloPrerevision').style.position = 'relative';
+            // filas de tabla: 'table-row' (con 'block' la fila se sale de la grilla de columnas)
+            ['facturacion', 'pinQuemado', 'pin', 'moduloPrerevision'].forEach(function(id) {
+                var tr = document.getElementById(id);
+                tr.style.display = 'table-row';
+                tr.style.position = 'static';
+            });
+            document.getElementById('listaPruebas').style.display = 'block';
+            document.getElementById('listaPruebas').style.position = 'relative';
+            // restaurar filas que la reinspección pudo ocultar
+            document.querySelectorAll('#listaPruebas li').forEach(function(li) {
+                li.style.display = 'flex';
+            });
+            document.getElementById('infotecnomecanica').style.display = 'block';
+            document.getElementById('infotecnomecanica').style.position = 'relative';
         };
 
-        var ocultarComponente = function () {
+        var ocultarComponente = function() {
             //            var btnAsignar = document.getElementById("btnAsignar");
             //            btnAsignar.disabled = true;
             document.getElementById('titPruebas').style.display = 'none';
             document.getElementById('titPruebas').style.position = 'abosolute';
-            document.getElementById('tabPruebas').style.display = 'none';
-            document.getElementById('tabPruebas').style.position = 'abosolute';
+            document.getElementById('listaPruebas').style.display = 'none';
+            document.getElementById('listaPruebas').style.position = 'abosolute';
+            document.getElementById('infotecnomecanica').style.display = 'none';
+            document.getElementById('infotecnomecanica').style.position = 'abosolute';
+            // document.getElementById('tabPruebas').style.display = 'none';
+            // document.getElementById('tabPruebas').style.position = 'abosolute';
             document.getElementById('btnAsignar').style.display = 'none';
             document.getElementById('btnAsignar').style.position = 'abosolute';
             document.getElementById('facturacion').style.display = 'none';
@@ -856,7 +1883,7 @@
 
 
 
-        var asignarPreventiva1ra = function (e) {
+        var asignarPreventiva1ra = function(e) {
             mostrarComponente();
             $('#titulo_').text("PREVENTIVA");
             tipoTipoInspeccion = 'Preventiva';
@@ -869,13 +1896,15 @@
                 url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec1ra',
                 data: data,
                 type: 'post',
-                success: function (r) {
+                success: function(r) {
                     var v = JSON.parse(r);
                     vehiculo = new Object();
                     vehiculo = v;
                     configurar2703();
                     if ($('#rtmec-' + vehiculo.numero_placa).val() !== 'Primera vez') {
-                        setMensaje('El vehículo con placa ' + vehiculo.numero_placa + ' se encuentra actualmente en proceso de inspección tecnicomecánica y no se le puede asignar un tipo de inspección diferente', '');
+                        setMensaje('El vehículo con placa ' + vehiculo.numero_placa +
+                            ' se encuentra actualmente en proceso de inspección tecnicomecánica y no se le puede asignar un tipo de inspección diferente',
+                            '');
                         ocultarComponente();
                     } else {
                         setMensaje('PRIMERA VEZ PARA ' + vehiculo.numero_placa, '');
@@ -897,6 +1926,8 @@
                         document.getElementById('pinQuemado').style.position = 'absolute';
                         document.getElementById('pin').style.display = 'none';
                         document.getElementById('pin').style.position = 'absolute';
+                        document.getElementById('infotecnomecanica').style.display = 'none';
+                        document.getElementById('infotecnomecanica').style.position = 'absolute';
                         if (asignarNoFactura === '1') {
                             getNumFactura();
                         }
@@ -906,7 +1937,7 @@
         };
 
 
-        var asignarPreventiva2da = function (placa, idhojatrabajo) {
+        var asignarPreventiva2da = function(placa, idhojatrabajo) {
             mostrarComponente();
             $('#titulo_').text("PREVENTIVA");
             tipoTipoInspeccion = 'Preventiva';
@@ -920,13 +1951,15 @@
                 url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec2da',
                 data: data,
                 type: 'post',
-                success: function (r) {
+                success: function(r) {
                     var dat = JSON.parse(r);
                     vehiculo = new Object();
                     vehiculo = dat.vehiculo;
                     configurar2703();
                     if ($('#rtmec-' + vehiculo.numero_placa).val() !== 'Primera vez') {
-                        setMensaje('El vehículo con placa ' + vehiculo.numero_placa + ' se encuentra actualmente en proceso de inspección tecnicomecánica y no se le puede asignar un tipo de inspección diferente', '');
+                        setMensaje('El vehículo con placa ' + vehiculo.numero_placa +
+                            ' se encuentra actualmente en proceso de inspección tecnicomecánica y no se le puede asignar un tipo de inspección diferente',
+                            '');
                         ocultarComponente();
                     } else {
                         setMensaje('SEGUNDA VEZ PARA ' + vehiculo.numero_placa, '');
@@ -938,6 +1971,8 @@
                         document.getElementById('pinQuemado').style.position = 'absolute';
                         document.getElementById('pin').style.display = 'none';
                         document.getElementById('pin').style.position = 'absolute';
+                        document.getElementById('infotecnomecanica').style.display = 'none';
+                        document.getElementById('infotecnomecanica').style.position = 'absolute';
                         dat.pruebas[0].camara = '1';
                         dat.pruebas[0].visual = '1';
                         setPrueba("luxometro", dat.pruebas[0].luxometro);
@@ -957,7 +1992,7 @@
         };
 
 
-        var asignarPruebaLibre = function (e) {
+        var asignarPruebaLibre = function(e) {
             //            console.log($('#rtmec-' + vehiculo.numero_placa));
             mostrarComponente();
             $('#titulo_').text("PRUEBA LIBRE");
@@ -971,14 +2006,16 @@
                 url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/asignarRTMec1ra',
                 data: data,
                 type: 'post',
-                success: function (r) {
+                success: function(r) {
                     //                    console.log('hola');
                     var v = JSON.parse(r);
                     vehiculo = new Object();
                     vehiculo = v;
                     configurar2703();
                     if ($('#rtmec-' + vehiculo.numero_placa).val() !== 'Primera vez') {
-                        setMensaje('El vehículo con placa ' + vehiculo.numero_placa + ' se encuentra actualmente en proceso de inspección tecnicomecánica y no se le puede asignar un tipo de inspección diferente', '');
+                        setMensaje('El vehículo con placa ' + vehiculo.numero_placa +
+                            ' se encuentra actualmente en proceso de inspección tecnicomecánica y no se le puede asignar un tipo de inspección diferente',
+                            '');
                         ocultarComponente();
                     } else {
                         setMensaje('PRUEBA LIBRE PARA ' + vehiculo.numero_placa, '');
@@ -991,6 +2028,8 @@
                         document.getElementById('pinQuemado').style.position = 'absolute';
                         document.getElementById('pin').style.display = 'none';
                         document.getElementById('pin').style.position = 'absolute';
+                        document.getElementById('infotecnomecanica').style.display = 'none';
+                        document.getElementById('infotecnomecanica').style.position = 'absolute';
                     }
 
 
@@ -998,7 +2037,7 @@
             });
         };
 
-        var setPrueba = function (prueba, valor) {
+        var setPrueba = function(prueba, valor) {
             switch (valor) {
                 case '1':
                     habilitarComponente(prueba, true);
@@ -1015,7 +2054,7 @@
             }
         };
 
-        var setMoto = function () {
+        var setMoto = function() {
             habilitarComponente('luxometro', false);
             checkComponente('luxometro', true);
             habilitarComponente('opacidad', false);
@@ -1046,19 +2085,19 @@
             checkComponente('visual', true);
             habilitarComponente('suspension', false);
             checkComponente('suspension', false);
-            if (vehiculo.idclase == 30) {
-                habilitarComponente('alineacion', false);
-                checkComponente('alineacion', true);
-            } else {
-                habilitarComponente('alineacion', false);
-                checkComponente('alineacion', false);
-            }
+            //  if (vehiculo.idclase == 30) {
+            //     habilitarComponente('alineacion', false);
+            //     checkComponente('alineacion', true);
+            // } else {
+            habilitarComponente('alineacion', false);
+            checkComponente('alineacion', false);
+            // }
 
         };
 
 
 
-        var setLiviano = function () {
+        var setLiviano = function() {
 
             habilitarComponente('luxometro', false);
             checkComponente('luxometro', true);
@@ -1105,7 +2144,7 @@
             checkComponente('alineacion', true);
         };
 
-        var setPesado = function () {
+        var setPesado = function() {
             habilitarComponente('luxometro', false);
             checkComponente('luxometro', true);
             if (pedirSonometro === "1") {
@@ -1152,7 +2191,7 @@
             checkComponente('alineacion', true);
         };
 
-        var setPl = function () {
+        var setPl = function() {
             habilitarComponente('luxometro', true);
             checkComponente('luxometro', false);
             habilitarComponente('opacidad', true);
@@ -1175,7 +2214,7 @@
             checkComponente('alineacion', false);
         };
 
-        var habilitarComponente = function (id, valor) {
+        var habilitarComponente = function(id, valor) {
             if (valor) {
                 document.getElementById(id).disabled = false;
             } else {
@@ -1183,7 +2222,7 @@
             }
         };
 
-        var checkComponente = function (id, valor) {
+        var checkComponente = function(id, valor) {
             if (valor) {
                 document.getElementById(id).checked = true;
             } else {
@@ -1194,7 +2233,7 @@
 
         };
 
-        var unChekedAll = function () {
+        var unChekedAll = function() {
             checkComponente('luxometro', false);
             checkComponente('opacidad', false);
             checkComponente('gases', false);
@@ -1207,12 +2246,21 @@
             checkComponente('alineacion', false);
         };
 
-        var asignarPrueba = function () {
+        var asignarPrueba = async function() {
+            // if (ifRemolque) {
+            // 		alert("Remolques y semiremolques no pueden ser inspeccionados en este módulo.");
+            // 		return;
+            // }
             var asignar = true;
             var btnAsignar = document.getElementById("btnAsignar");
             btnAsignar.disabled = true;
             switch (tipoTipoInspeccion) {
                 case 'RTMec':
+
+
+
+
+
                     if (facturacion === '1' && reinspeccion === '0') {
                         if ($("#noFactura").val() === '') {
                             setMensaje('INGRESE EL NÚMERO DE FACTURA', 'salmon');
@@ -1247,7 +2295,9 @@
                     if (moduloPrerevision === '1') {
                         validarPrerevision();
                         if (existePrerevision === '0' && !document.getElementById('chkModuloPre').checked) {
-                            setMensaje('EL VEHÍCULO NO TIENE PREREVISIÓN DIGITAL ASIGNADA, PARA CONTINUAR, HABILITE "PREREVISIÓN FÍSICA"', 'salmon');
+                            setMensaje(
+                                'EL VEHÍCULO NO TIENE PREREVISIÓN DIGITAL ASIGNADA, PARA CONTINUAR, HABILITE "PREREVISIÓN FÍSICA"',
+                                'salmon');
                             asignar = false;
                             btnAsignar.disabled = false;
                         }
@@ -1257,6 +2307,7 @@
                         setMensaje('INGRESE EL PIN', 'salmon');
                         asignar = false;
                     }
+
                     //                    var btnAsignar = document.getElementById("btnAsignar");
                     //                    btnAsignar.disabled = true;
                     var segundos = 1;
@@ -1266,39 +2317,39 @@
 
 
                         if (activoSicov === '1' && sicov === 'CI2') {
-                            var proceso = setInterval(function () {
+                            var proceso = setInterval(function() {
                                 setMensaje('Por favor espere...', 'black');
                                 if (segundos === 0) {
                                     clearInterval(proceso);
-                                    var e = document.getElementById('chkpinQuemado');
-                                    if (!e.checked) {
-                                        quemarPin();
+                                    if ($('#chkRecaudoColpatria').is(':checked')) {
+                                        // Recaudo Colpatria: se mantiene el flujo existente (utilizar y, si falla, consultar).
+                                        quemarPin(reinspeccion);
                                     } else {
-                                        insertarPruebas();
-                                        quemadoSICOV();
+                                        // Orden: primero CONSULTAR el PIN y, si está disponible, UTILIZARLO.
+                                        consultarYUtilizarPin(reinspeccion);
                                     }
-                                    //                                    btnAsignar.disabled = false;
                                 }
                                 segundos--;
                             }, 500);
                         } else if (activoSicov === '1' && sicov === 'INDRA') {
-                            var proceso = setInterval(function () {
+                            var proceso = setInterval(function() {
                                 setMensaje('Por favor espere...', 'black');
                                 if (segundos === 0) {
                                     clearInterval(proceso);
+                                    //TODO: habilitar esto
                                     if (verificarPin === "1")
                                         verificarPinIndra();
                                     else
-                                        insertarPruebas();
+                                        insertarPruebas(reinspeccion);
                                 }
                                 segundos--;
                             }, 500);
                         } else {
-                            var proceso = setInterval(function () {
+                            var proceso = setInterval(function() {
                                 setMensaje('Por favor espere...', 'black');
                                 if (segundos === 0) {
                                     clearInterval(proceso);
-                                    insertarPruebas();
+                                    insertarPruebas(reinspeccion);
                                     //                                    btnAsignar.disabled = false;
                                 }
                                 segundos--;
@@ -1369,7 +2420,7 @@
                 data: {
                     token: token
                 },
-                success: function (data, textStatus, jqXHR) {
+                success: function(data, textStatus, jqXHR) {
                     if (data === 1) {
                         tokenval = token;
                         $('#Modal-token').hide();
@@ -1378,18 +2429,18 @@
                         $("#valid-token").html('El token no es correcto');
                     }
                 },
-                error: function (jqXHR, textStatus, errorThrown) {
+                error: function(jqXHR, textStatus, errorThrown) {
                     alert('Error: ' + jqXHR);
                 }
             });
         }
-        var setMensaje = function (msj, color) {
+        var setMensaje = function(msj, color) {
             document.getElementById("mensaje").style.color = color;
             $("#mensaje").text(msj);
         };
         var existePrerevision = '0';
 
-        var validarPrerevision = function () {
+        var validarPrerevision = function() {
             var numero_placa = vehiculo.numero_placa;
             var data = {
                 numero_placa: numero_placa
@@ -1399,14 +2450,14 @@
                 data: data,
                 type: 'post',
                 async: false,
-                success: function (rta) {
+                success: function(rta) {
                     existePrerevision = rta;
                 }
             });
         };
 
         var existeFactura = '0';
-        var validarFactura = function () {
+        var validarFactura = function() {
             var noFactura = $('#noFactura').val();
             if (noFactura !== '0') {
                 var data = {
@@ -1418,46 +2469,127 @@
                     data: data,
                     type: 'post',
                     async: false,
-                    success: function (rta) {
+                    success: function(rta) {
                         existeFactura = rta;
                     }
                 });
             }
         };
 
-        var quemarPin = function () {
-            setMensaje('POR FAVOR ESPERE....', 'black');
+        var quemarPin = function(reinspeccion) {
+            // inicioRtmYAsignarCi2(reinspeccion);
             var pin = $('#pin_').val();
             var tipo_rtm = '1';
             if (reinspeccion === '1') {
                 tipo_rtm = '2';
             }
+            const url = '<?php echo base_url(); ?>index.php/oficina/ci2/Cci2/utilizar_pin';
             var data = {
-                p_pin: pin,
-                p_tipo_rtm: tipo_rtm,
-                p_placa: vehiculo.numero_placa,
-                sicovModoAlternativo: localStorage.getItem("sicovModoAlternativo"),
-                ipSicovAlternativo: localStorage.getItem("ipSicovAlternativo"),
-                ipSicov: ipSicov,
-                usuarioSicov: usuarioSicov,
-                claveSicov: claveSicov
+                tipoRtm: tipo_rtm,
+                pPin: pin,
+                pPlaca: vehiculo.numero_placa.toUpperCase(),
             };
             $.ajax({
-                url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/quemarPIN',
-                data: data,
+                url: url,
+                data: JSON.stringify(data),
                 type: 'post',
+                contentType: 'application/json; charset=UTF-8',
+                dataType: 'json',
+                processData: false,
                 async: false,
-                success: function (rta) {
-                    var mensaje = rta.split("|");
-                    if (mensaje[3] === 'exito') {
-                        insertarPruebas();
+                success: function(rta) {
+                    var colpatria = $('#chkRecaudoColpatria').is(':checked');
+                    if (rta.codigo === "0000" || (!colpatria && rta.codigo === "1000")) {
+                        setMensaje(rta.mensaje, 'green');
+                        inicioRtmYAsignarCi2(reinspeccion);
+                    } else if ($('#chkRecaudoColpatria').is(':checked')) {
+                        // Recaudo Colpatria: el PIN pudo quemarse por otro canal; si la consulta lo
+                        // confirma como quemado (2007) se deja pasar, si no consultarPinQuemado muestra el error.
+                        consultarPinQuemado(reinspeccion);
                     } else {
-                        setMensaje("MENSAJE DE SICOV CI2: " + mensaje[0], 'salmon');
+                        setMensaje(rta.mensaje, 'red');
                     }
                 }
             });
         };
-        var verificarPinIndra = function () {
+
+        // SICOV CI2 (spec 08): con el PIN ya quemado, abre la inspección (borde inspeccion/inicio; el PIN no
+        // viaja, solo se quemó por SICOV v1) y solo entonces crea la hoja de trabajo. Si la apertura falla no se crea hoja; el PIN
+        // ya está quemado, así que se marca "PIN quemado" para que el reintento use consultarPinQuemado().
+        async function inicioRtmYAsignarCi2(reinspeccion) {
+            // Solo con SICOV v2 activo y operador CI2 se abre la inspección; con la API anterior
+            // el flujo sigue directo a crear la hoja de trabajo.
+            if (sicov2 == "1" && sicov === "CI2") {
+                const ok = await inicioRtmCi2(vehiculo.numero_placa);
+                if (!ok) {
+                    $('#chkpinQuemado').prop('checked', true);
+                    document.getElementById('btnAsignar').disabled = false;
+                    setMensaje('EL PIN YA FUE QUEMADO PERO NO SE PUDO ABRIR LA INSPECCIÓN EN SICOV. CORRIJA EL ERROR Y PRESIONE ASIGNAR DE NUEVO.', 'red');
+                    return;
+                }
+            }
+            insertarPruebas(reinspeccion);
+        }
+
+        // Sin Recaudo Colpatria: consulta el PIN (consulta_pin) y solo después lo utiliza (utilizar_pin).
+        //  2006 = disponible -> se utiliza; 2007 = ya utilizado para esta placa -> se continúa sin volver a quemarlo.
+        function consultarYUtilizarPin(reinspeccion) {
+            setMensaje('Consultando el PIN...', 'black');
+            $.ajax({
+                url: '<?php echo base_url(); ?>index.php/oficina/ci2/Cci2/consulta_pin',
+                data: JSON.stringify({
+                    pPin: $('#pin_').val(),
+                    pPlaca: vehiculo.numero_placa.toUpperCase(),
+                }),
+                type: 'post',
+                contentType: 'application/json; charset=UTF-8',
+                dataType: 'json',
+                processData: false,
+                async: false,
+                success: function(rta) {
+                    if (rta.codigo === "2006") {
+                        quemarPin(reinspeccion);
+                    } else if (rta.success && rta.codigo === "2008") {
+                        inicioRtmYAsignarCi2(reinspeccion);
+                    } else {
+                        setMensaje(rta.mensaje || 'No se pudo consultar el PIN', 'red');
+                    }
+                },
+                error: function() {
+                    setMensaje('ERROR AL CONSULTAR EL PIN EN SICOV', 'red');
+                }
+            });
+        }
+
+        function consultarPinQuemado(reinspeccion) {
+            const url = '<?php echo base_url(); ?>index.php/oficina/ci2/Cci2/consulta_pin';
+            var data = {
+                pPin: $('#pin_').val(),
+                pPlaca: vehiculo.numero_placa.toUpperCase(),
+            };
+            $.ajax({
+                url: url,
+                data: JSON.stringify(data),
+                type: 'post',
+                contentType: 'application/json; charset=UTF-8',
+                dataType: 'json',
+                processData: false,
+                async: false,
+                success: function(rta) {
+                    if (rta.success && rta.codigo === "2007") {
+                        inicioRtmYAsignarCi2(reinspeccion);
+                        // quemadoSICOV();
+                    } else {
+                        setMensaje(rta.mensaje, 'red');
+                    }
+                }
+            });
+        }
+
+
+
+
+        var verificarPinIndra = function() {
             setMensaje('POR FAVOR ESPERE....', 'black');
             //            var pin = $('#pin_').val();
             //            var tipo_rtm = '1';
@@ -1474,15 +2606,22 @@
                 // ipSicovAlternativo: ipSicovAlternativo,
                 ipSicov: ipSicov
             };
-            //            console.log(data);
+            // console.log(data);
             $.ajax({
                 url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/verificarPIN',
                 data: data,
                 type: 'post',
                 async: false,
-                success: function (rta) {
+                success: function(rta) {
                     if (rta !== "") {
-                        var pin = JSON.parse(rta);
+                        var pin;
+                        try {
+                            pin = JSON.parse(rta);
+                        } catch (e) {
+                            console.error('verificarPIN: respuesta no válida', rta);
+                            setMensaje("RESPUESTA NO VÁLIDA AL VERIFICAR EL PIN EN SICOV", 'salmon');
+                            return;
+                        }
                         if (parseInt(pin.codRespuesta) === 1) {
                             insertarPruebas();
                         } else {
@@ -1492,12 +2631,16 @@
                         setMensaje("NO HAY CONEXIÓN CON SICOV PARA VERIFICACIÓN DE PIN", 'salmon');
                     }
 
-                    //                    insertarPruebas();
+                    // insertarPruebas();
+                },
+                error: function(jqXHR) {
+                    console.error('verificarPIN: HTTP ' + jqXHR.status, jqXHR.responseText);
+                    setMensaje("ERROR AL VERIFICAR EL PIN EN SICOV (HTTP " + jqXHR.status + ")", 'salmon');
                 }
             });
         };
 
-        var quemadoSICOV = function () {
+        var quemadoSICOV = function() {
             var data = {
                 idhojapruebas: idhojapruebas,
                 placa: vehiculo.numero_placa,
@@ -1511,8 +2654,15 @@
             });
         };
 
-        var insertarPruebas = function () {
+        var insertarPruebas = async function(reinspec = false) {
+            let planPruebas = [];
+            let responseplan = true;
+
             var pruebas = new Object();
+            if (reinspec == 1 || reinspec == "1")
+                reinspec = true;
+            else
+                reinspec = false;
             pruebas.luxometro = document.getElementById('luxometro').checked;
             pruebas.opacidad = document.getElementById('opacidad').checked;
             pruebas.gases = document.getElementById('gases').checked;
@@ -1581,187 +2731,305 @@
             pruebas.pin0 = $('#pin_').val();
             pruebas.idhojapruebas = idhojapruebas;
 
-            var data = {
-                pruebas: pruebas,
-                aplicares2703: document.getElementById('chkAplicaRes2703').checked,
-                autoregulado: document.getElementById('chkAutoregulado').checked,
-                numero_placa: vehiculo.numero_placa
-            };
+            /// sicov 2.0 INDRA
+            // console.log("reinspeccion", reinspeccion)
+            if ((reinspeccion == "0" || reinspeccion == "1") && sicov2 == "1" && (activoSicov === '1' && sicov === 'INDRA')) {
+                // let ordersicov = JSON.parse(localStorage.getItem('ordenPruebasSicov'));
+                // planPruebas = ordersicov
+                //     .filter(key => pruebas[key] === true && tipoPruebaMap[key])
+                //     .map((key, index) => ({
+                //         tipoPruebaId: tipoPruebaMap[key].tipoPruebaId,
+                //         nombre: tipoPruebaMap[key].nombre,
+                //         esObligatoria: true,
+                //         orden: index + 1,
+                //     }));
 
-            console.log(data);
-            $.ajax({
-                url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/insertarPruebas',
-                data: data,
-                type: 'post',
-                mimeType: 'json',
-                async: false,
-                success: function (rta) {
-                    if (rta.cadena !== "") {
-                        envioBasicCAr(rta.cadena, rta.idhojapruebas);
-                    }
-                    var idHPr = rta.idhojapruebas;
-                    if (idHPr === "FALSE") {
-                        //                        location.reload();
-                    } else {
-                        $.ajax({
-                            url: '<?php echo base_url(); ?>index.php/Cconfiguracion/getDominio',
-                            type: 'post',
-                            success: function (dominio) {
-                                var tipo_inspeccion = "1";
-                                if (tipoTipoInspeccion === 'Preventiva') {
-                                    tipo_inspeccion = '2';
-                                } else if (tipoTipoInspeccion === 'Prueba libre') {
-                                    tipo_inspeccion = '3';
-                                }
-                                var reins = reinspeccion;
-                                if (reinspeccion === '4444' || reinspeccion === '8888') {
-                                    reins = '0';
-                                } else if (vehiculo.reinspeccion === '44441') {
-                                    reins = '1';
-                                }
+                let ordersicov = JSON.parse(localStorage.getItem('ordenPruebasSicov'));
 
-                                var data = {
-                                    placa: vehiculo.numero_placa + "-" + reins,
-                                    tipo_vehiculo: vehiculo.idtipo_vehiculo,
-                                    clase: vehiculo.idclase,
-                                    servicio: vehiculo.idservicio,
-                                    taximetro: vehiculo.taximetro,
-                                    tipo_inspeccion: tipo_inspeccion,
-                                    valor: $('#costo').val()
+                const clavesFas = ['alineacion', 'frenometro', 'suspension'];
+                const todasFas = clavesFas.every(key => pruebas[key] === true);
 
-                                };
-                                console.log(data)
+                let clavesFiltradas;
 
-                                if (parseInt(localStorage.getItem("contador")) < parseInt(localStorage.getItem("actualizado")) && data.tipo_inspeccion == "2") {
-                                    console.log("entra por if");
+                if (todasFas) {
+                    // Se agrupan las 3 en un solo item "fas", en la posición de la primera que aparezca en el orden
+                    let insertado = false;
+                    clavesFiltradas = ordersicov.reduce((acc, key) => {
+                        if (clavesFas.includes(key)) {
+                            if (!insertado) {
+                                acc.push('fas');
+                                insertado = true;
+                            }
+                            // las otras 2 claves FAS se omiten, ya quedaron representadas por 'fas'
+                        } else if (pruebas[key] === true && tipoPruebaMap[key]) {
+                            acc.push(key);
+                        }
+                        return acc;
+                    }, []);
+                } else {
+                    // Comportamiento original: cada prueba va individual
+                    clavesFiltradas = ordersicov.filter(key => pruebas[key] === true && tipoPruebaMap[key]);
+                }
 
-                                    //if (dominio == "cdatecmmas.tecmmas.com" && localStorage.getItem("contador") < 80 && data.tipo_inspeccion == "2") {
-                                    console.log("entras");
-                                    localStorage.setItem("contador", parseInt(localStorage.getItem("contador")) + 1)
-                                    $.ajax({
-                                        url: "http://" + dominio + "/cda/index.php/Cservicio/insertMercadeo",
-                                        data: data,
-                                        type: 'post',
-                                        async: false,
-                                        success: function (rta) { }
-                                    });
-                                } else {
-                                    console.log(data.tipo_inspeccion);
-                                    if (data.tipo_inspeccion !== "2") {
-                                        console.log("entra por else");
+                planPruebas = clavesFiltradas.map((key, index) => ({
+                    tipoPruebaId: tipoPruebaMap[key].tipoPruebaId,
+                    nombre: tipoPruebaMap[key].nombre,
+                    esObligatoria: true,
+                    orden: index + 1,
+                }));
+
+                const vectorpruebassicov = {
+                    inspeccionId: parseInt(localStorage.getItem("inspeccionId")),
+                    reinspeccion: reinspec,
+                    pistaId: localStorage.getItem("lineaInspeccionSeleccionada"),
+                    caracteristicas: {
+                        claseVehiculo: parseInt(vehiculo.idclase),
+                        tipoCombustible: parseInt(vehiculo.idtipocombustiblesicov),
+                        tipoServicio: parseInt(vehiculo.idtiposerviciosicov),
+                        pesoBruto: parseInt(vehiculo.peso_bruto)
+
+                    },
+                    planPruebas: planPruebas
+                }
+
+                // console.log("vectorpruebassicov", vectorpruebassicov)
+
+                responseplan = await planInspeccion(vectorpruebassicov);
+            } else {
+                responseplan = true;
+            }
+
+
+            if (responseplan) {
+                var data = {
+                    pruebas: pruebas,
+                    aplicares2703: document.getElementById('chkAplicaRes2703').checked,
+                    autoregulado: document.getElementById('chkAutoregulado').checked,
+                    numero_placa: vehiculo.numero_placa,
+                    inspeccionId: localStorage.getItem("inspeccionId") ?? "NA",
+                    planPruebas: planPruebas ?? []
+                };
+
+                // console.log(data);
+
+                $.ajax({
+                    url: '<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/insertarPruebas',
+                    data: data,
+                    type: 'post',
+                    mimeType: 'json',
+                    async: false,
+                    success: function(rta) {
+                        console.log(rta)
+                        if (rta.cadena !== "") {
+                            envioBasicCAr(rta.cadena, rta.idhojapruebas);
+                        }
+                        var idHPr = rta.idhojapruebas;
+                        if (idHPr === "FALSE") {
+                            //                        location.reload();
+                        } else {
+                            $.ajax({
+                                url: '<?php echo base_url(); ?>index.php/Cconfiguracion/getDominio',
+                                type: 'post',
+                                success: function(dominio) {
+                                    var tipo_inspeccion = "1";
+                                    if (tipoTipoInspeccion === 'Preventiva') {
+                                        tipo_inspeccion = '2';
+                                    } else if (tipoTipoInspeccion === 'Prueba libre') {
+                                        tipo_inspeccion = '3';
+                                    }
+                                    var reins = reinspeccion;
+                                    if (reinspeccion === '4444' || reinspeccion === '8888') {
+                                        reins = '0';
+                                    } else if (vehiculo.reinspeccion === '44441') {
+                                        reins = '1';
+                                    }
+
+                                    var data = {
+                                        placa: vehiculo.numero_placa + "-" + reins,
+                                        tipo_vehiculo: vehiculo.idtipo_vehiculo,
+                                        clase: vehiculo.idclase,
+                                        servicio: vehiculo.idservicio,
+                                        taximetro: vehiculo.taximetro,
+                                        tipo_inspeccion: tipo_inspeccion,
+                                        valor: $('#costo').val()
+
+                                    };
+                                    console.log(data)
+
+                                    if (parseInt(localStorage.getItem("contador")) < parseInt(
+                                            localStorage.getItem("actualizado")) && data
+                                        .tipo_inspeccion == "2") {
+                                        console.log("entra por if");
+
+                                        //if (dominio == "cdatecmmas.tecmmas.com" && localStorage.getItem("contador") < 80 && data.tipo_inspeccion == "2") {
+                                        console.log("entras");
+                                        localStorage.setItem("contador", parseInt(localStorage
+                                            .getItem("contador")) + 1)
                                         $.ajax({
-                                            url: "http://" + dominio + "/cda/index.php/Cservicio/insertMercadeo",
+                                            url: "http://" + dominio +
+                                                "/cda/index.php/Cservicio/insertMercadeo",
                                             data: data,
                                             type: 'post',
                                             async: false,
-                                            success: function (rta) { }
+                                            success: function(rta) {}
                                         });
+                                    } else {
+                                        console.log(data.tipo_inspeccion);
+                                        if (data.tipo_inspeccion !== "2") {
+                                            console.log("entra por else");
+                                            $.ajax({
+                                                url: "http://" + dominio +
+                                                    "/cda/index.php/Cservicio/insertMercadeo",
+                                                data: data,
+                                                type: 'post',
+                                                async: false,
+                                                success: function(rta) {}
+                                            });
+                                        }
+
                                     }
 
+                                    //                                console.log(salaEspera);
+                                    if (salaEspera === "1") {
+                                        var vehiculo_ = new Object();
+                                        vehiculo_.idhojapruebas = idHPr;
+                                        vehiculo_.placa = vehiculo.numero_placa;
+                                        vehiculo_.marca = vehiculo.marca;
+                                        vehiculo_.linea = vehiculo.linea;
+                                        vehiculo_.modelo = vehiculo.ano_modelo;
+                                        vehiculo_.clase = vehiculo.clase;
+                                        vehiculo_.color = vehiculo.color;
+                                        vehiculo_.servicio = vehiculo.idservicio;
+                                        vehiculo_.reinspeccion = reinspeccion;
+
+                                        if (pruebas.luxometro)
+                                            vehiculo_.luces = "1";
+                                        else
+                                            vehiculo_.luces = "0";
+                                        if (pruebas.opacidad)
+                                            vehiculo_.opacidad = "1";
+                                        else
+                                            vehiculo_.opacidad = "0";
+                                        if (pruebas.gases)
+                                            vehiculo_.gases = "1";
+                                        else
+                                            vehiculo_.gases = "0";
+                                        if (pruebas.sonometro)
+                                            vehiculo_.sonometro = "1";
+                                        else
+                                            vehiculo_.sonometro = "0";
+                                        if (pruebas.camara)
+                                            vehiculo_.camara = "1";
+                                        else
+                                            vehiculo_.camara = "0";
+                                        if (pruebas.taximetro)
+                                            vehiculo_.taximetro = "1";
+                                        else
+                                            vehiculo_.taximetro = "0";
+                                        if (pruebas.frenometro)
+                                            vehiculo_.frenos = "1";
+                                        else
+                                            vehiculo_.frenos = "0";
+                                        if (pruebas.visual)
+                                            vehiculo_.visual = "1";
+                                        else
+                                            vehiculo_.visual = "0";
+                                        if (pruebas.suspension)
+                                            vehiculo_.suspension = "1";
+                                        else
+                                            vehiculo_.suspension = "0";
+                                        if (pruebas.alineacion)
+                                            vehiculo_.alineacion = "1";
+                                        else
+                                            vehiculo_.alineacion = "0";
+                                        vehiculo_.certificado = "0";
+                                        vehiculo_.llamar = "0";
+                                        var data_ = {
+                                            vehiculo: vehiculo_
+                                        };
+                                        //                                    $.ajax({
+                                        //                                        url: "<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/insertVisor",
+                                        //                                        data: data_,
+                                        //                                        type: 'post',
+                                        //                                        mimeType: 'json',
+                                        //                                        async: false,
+                                        //                                        success: function (data, textStatus, jqXHR) {
+                                        //
+                                        //                                        }, error: function (jqXHR, textStatus, errorThrown) {
+                                        //                                            $('#div_error').html('Error:' + jqXHR.responseText + " - " + textStatus);
+                                        //                                        }
+                                        ////                                        ,
+                                        ////                                        success: function (rta) {
+                                        ////                                        }
+                                        //                                    });
+                                        $.ajax({
+                                            url: "http://" + dominio +
+                                                "/cda/index.php/Csala/insertar",
+                                            data: data_,
+                                            type: 'post',
+                                            async: false
+                                            //                                        ,
+                                            //                                        success: function (rta) {
+                                            //                                        }
+                                        });
+
+                                    }
                                 }
-
-                                //                                console.log(salaEspera);
-                                if (salaEspera === "1") {
-                                    var vehiculo_ = new Object();
-                                    vehiculo_.idhojapruebas = idHPr;
-                                    vehiculo_.placa = vehiculo.numero_placa;
-                                    vehiculo_.marca = vehiculo.marca;
-                                    vehiculo_.linea = vehiculo.linea;
-                                    vehiculo_.modelo = vehiculo.ano_modelo;
-                                    vehiculo_.clase = vehiculo.clase;
-                                    vehiculo_.color = vehiculo.color;
-                                    vehiculo_.servicio = vehiculo.idservicio;
-                                    vehiculo_.reinspeccion = reinspeccion;
-
-                                    if (pruebas.luxometro)
-                                        vehiculo_.luces = "1";
-                                    else
-                                        vehiculo_.luces = "0";
-                                    if (pruebas.opacidad)
-                                        vehiculo_.opacidad = "1";
-                                    else
-                                        vehiculo_.opacidad = "0";
-                                    if (pruebas.gases)
-                                        vehiculo_.gases = "1";
-                                    else
-                                        vehiculo_.gases = "0";
-                                    if (pruebas.sonometro)
-                                        vehiculo_.sonometro = "1";
-                                    else
-                                        vehiculo_.sonometro = "0";
-                                    if (pruebas.camara)
-                                        vehiculo_.camara = "1";
-                                    else
-                                        vehiculo_.camara = "0";
-                                    if (pruebas.taximetro)
-                                        vehiculo_.taximetro = "1";
-                                    else
-                                        vehiculo_.taximetro = "0";
-                                    if (pruebas.frenometro)
-                                        vehiculo_.frenos = "1";
-                                    else
-                                        vehiculo_.frenos = "0";
-                                    if (pruebas.visual)
-                                        vehiculo_.visual = "1";
-                                    else
-                                        vehiculo_.visual = "0";
-                                    if (pruebas.suspension)
-                                        vehiculo_.suspension = "1";
-                                    else
-                                        vehiculo_.suspension = "0";
-                                    if (pruebas.alineacion)
-                                        vehiculo_.alineacion = "1";
-                                    else
-                                        vehiculo_.alineacion = "0";
-                                    vehiculo_.certificado = "0";
-                                    vehiculo_.llamar = "0";
-                                    var data_ = {
-                                        vehiculo: vehiculo_
-                                    };
-                                    //                                    $.ajax({
-                                    //                                        url: "<?php echo base_url(); ?>index.php/oficina/pruebas/Cpruebas/insertVisor",
-                                    //                                        data: data_,
-                                    //                                        type: 'post',
-                                    //                                        mimeType: 'json',
-                                    //                                        async: false,
-                                    //                                        success: function (data, textStatus, jqXHR) {
-                                    //
-                                    //                                        }, error: function (jqXHR, textStatus, errorThrown) {
-                                    //                                            $('#div_error').html('Error:' + jqXHR.responseText + " - " + textStatus);
-                                    //                                        }
-                                    ////                                        ,
-                                    ////                                        success: function (rta) {
-                                    ////                                        }
-                                    //                                    });
-                                    $.ajax({
-                                        url: "http://" + dominio + "/cda/index.php/Csala/insertar",
-                                        data: data_,
-                                        type: 'post',
-                                        async: false
-                                                //                                        ,
-                                                //                                        success: function (rta) {
-                                                //                                        }
-                                    });
-
+                            });
+                            var segundos = 2;
+                            var proceso = setInterval(function() {
+                                setMensaje('ASIGNADO EXITOSAMENTE.', 'green');
+                                if (segundos === 0) {
+                                    clearInterval(proceso);
+                                    location.reload();
                                 }
-                            }
-                        });
-                        var segundos = 2;
-                        var proceso = setInterval(function () {
-                            setMensaje('ASIGNADO EXITOSAMENTE.', 'green');
-                            if (segundos === 0) {
-                                clearInterval(proceso);
-                                location.reload();
-                            }
-                            segundos--;
-                        }, 1000);
+                                segundos--;
+                            }, 1000);
+                        }
+                    },
+                    error(rta) {
+                        console.log(rta.responseText);
                     }
-                },
-                error(rta) {
-                    console.log(rta.responseText);
-                }
-            });
+                });
+            }
         };
+
+
+        async function planInspeccion(vectorplan) {
+            try {
+                const response = await fetch(`${API_BASE}/planInspeccion`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        token: localStorage.getItem('sicov_access_token'),
+                        vectorplan: vectorplan
+                    })
+                });
+
+                const data = await response.json();
+
+                // console.log(data)
+                if (data.success && data.data) {
+                    return true;
+                } else {
+                    console.error('❌ Error en obtener info pin:', data, 0);
+                    mostrarError("Respuesta sicov: " + data.error, data.error.details + "<br>" + data.validationErrors[0], 0);
+                    $("#btn-close-modal-rtm").click();
+                    return false;
+                }
+            } catch (error) {
+                mostrarError(
+                    'No se pudo completar el envío',
+                    'Ocurrió un error al procesar el plan de pruebas.<br><br>• <b>Sugerencia:</b> Compruebe que el vehículo tenga registrado el peso bruto vehicular.<br>• Si el error continúa tras reintentar, solicite asistencia a soporte técnico.',
+                    0
+                );
+                console.error('❌ Error en plan de pruebas:', error);
+                $("#btn-close-modal-rtm").click();
+                return false;
+            }
+        }
 
 
         function envioBasicCAr(basic, idprueba) {
@@ -1772,9 +3040,10 @@
                     "Authorization": "b56c19aa217e36a6c182be3ce6fab1851c32a6860f74a312f2cf6d230f6c1573",
                     "Content-Type": "application/json"
                 },
+                timeout: 3000,
 
                 data: basic,
-                success: function (rta) {
+                success: function(rta) {
                     console.log(rta)
                     if (rta.resp == "OK") {
                         var estado = 1;
@@ -1786,7 +3055,7 @@
                         guardarTabla(estado, tipo, idprueba);
                     }
                 },
-                errors: function (rta) {
+                errors: function(rta) {
                     console.log(rta);
                 }
             });
@@ -1801,10 +3070,10 @@
                     tipo: tipo,
                     idprueba: idprueba
                 },
-                success: function (rta) {
+                success: function(rta) {
                     console.log(rta);
                 },
-                errors: function (rta) {
+                errors: function(rta) {
                     console.log(rta);
                 }
             });
