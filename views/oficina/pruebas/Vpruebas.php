@@ -2549,7 +2549,7 @@
                 success: function(rta) {
                     if (rta.codigo === "2006") {
                         quemarPin(reinspeccion);
-                    } else if (rta.success && rta.codigo === "2008") {
+                    } else if (rta.success && (rta.codigo === "2008" || rta.codigo === "2007")) {
                         inicioRtmYAsignarCi2(reinspeccion);
                     } else {
                         setMensaje(rta.mensaje || 'No se pudo consultar el PIN', 'red');
@@ -2581,7 +2581,7 @@
                 processData: false,
                 async: false,
                 success: function(rta) {
-                    if (rta.success && rta.codigo === "2007") {
+                    if (rta.success && (rta.codigo === "2007" || rta.codigo === "2008")) {
                         inicioRtmYAsignarCi2(reinspeccion);
                         // quemadoSICOV();
                     } else {
