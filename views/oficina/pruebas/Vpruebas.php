@@ -2514,11 +2514,10 @@
             });
         };
 
-        // Falló utilizar_pin (o hubo timeout). En primera vez, o con Recaudo Colpatria, la consulta puede confirmar
-        // que el PIN sí quedó utilizado. En segunda vez sin Colpatria no sirve: el PIN ya figura utilizado desde
-        // la primera, así que no se asigna y se reintenta.
+        // Falló utilizar_pin (o hubo timeout). Sin Recaudo Colpatria no se asigna: se muestra el error y se reintenta.
+        // Con Recaudo Colpatria el PIN pudo quemarse por otro canal, así que se confirma con la consulta.
         function falloQuemado(reinspeccion, mensajeError) {
-            if (reinspeccion === '1' && !$('#chkRecaudoColpatria').is(':checked')) {
+            if (!$('#chkRecaudoColpatria').is(':checked')) {
                 setMensaje(mensajeError || 'No se pudo utilizar el PIN', 'red');
                 document.getElementById('btnAsignar').disabled = false;
                 return;
@@ -2564,7 +2563,9 @@
                 processData: false,
                 async: false,
                 success: function(rta) {
-                    if (rta.success && (rta.codigo === "2007" || rta.codigo === "2008")) {
+                    // 2008 (reportado con FUR) solo se acepta con Recaudo Colpatria.
+                    var colpatria = $('#chkRecaudoColpatria').is(':checked');
+                    if (rta.success && (rta.codigo === "2007" || (colpatria && rta.codigo === "2008"))) {
                         inicioRtmYAsignarCi2(reinspeccion);
                         // quemadoSICOV();
                     } else {
