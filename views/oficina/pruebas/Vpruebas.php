@@ -1842,6 +1842,8 @@
         var mostrarComponente = function() {
             var btnAsignar = document.getElementById("btnAsignar");
             btnAsignar.disabled = false;
+            // la casilla "PIN quemado" no se arrastra al siguiente vehículo
+            $('#chkpinQuemado').prop('checked', false);
             // filas de tabla: 'table-row' (con 'block' la fila se sale de la grilla de columnas)
             ['facturacion', 'pinQuemado', 'pin', 'moduloPrerevision'].forEach(function(id) {
                 var tr = document.getElementById(id);
@@ -2324,9 +2326,10 @@
                                     if ($('#chkRecaudoColpatria').is(':checked')) {
                                         // Recaudo Colpatria: se mantiene el flujo existente (utilizar y, si falla, consultar).
                                         quemarPin(reinspeccion);
+                                    } else if (!document.getElementById('chkpinQuemado').checked) {
+                                        quemarPin(reinspeccion);
                                     } else {
-                                        // Orden: primero CONSULTAR el PIN y, si está disponible, UTILIZARLO.
-                                        consultarYUtilizarPin(reinspeccion);
+                                        consultarPinQuemado(reinspeccion);
                                     }
                                 }
                                 segundos--;
@@ -2502,16 +2505,26 @@
                         setMensaje(rta.mensaje, 'green');
                         inicioRtmYAsignarCi2(reinspeccion);
                     } else {
-                        // Falló o hubo timeout: el PIN pudo quedar quemado (o quemarse por otro canal). Solo se
-                        // deja pasar si la consulta lo confirma como utilizado (2007).
-                        consultarPinQuemado(reinspeccion, rta.mensaje);
+                        falloQuemado(reinspeccion, rta.mensaje);
                     }
                 },
                 error: function() {
-                    consultarPinQuemado(reinspeccion, 'ERROR AL UTILIZAR EL PIN EN SICOV');
+                    falloQuemado(reinspeccion, 'ERROR AL UTILIZAR EL PIN EN SICOV');
                 }
             });
         };
+
+        // Falló utilizar_pin (o hubo timeout). En primera vez, o con Recaudo Colpatria, la consulta puede confirmar
+        // que el PIN sí quedó utilizado. En segunda vez sin Colpatria no sirve: el PIN ya figura utilizado desde
+        // la primera, así que no se asigna y se reintenta.
+        function falloQuemado(reinspeccion, mensajeError) {
+            if (reinspeccion === '1' && !$('#chkRecaudoColpatria').is(':checked')) {
+                setMensaje(mensajeError || 'No se pudo utilizar el PIN', 'red');
+                document.getElementById('btnAsignar').disabled = false;
+                return;
+            }
+            consultarPinQuemado(reinspeccion, mensajeError);
+        }
 
         // SICOV CI2 (spec 08): con el PIN ya quemado, abre la inspección (borde inspeccion/inicio; el PIN no
         // viaja, solo se quemó por SICOV v1) y solo entonces crea la hoja de trabajo. Si la apertura falla no se crea hoja; el PIN
@@ -2529,36 +2542,6 @@
                 }
             }
             insertarPruebas(reinspeccion);
-        }
-
-        // Sin Recaudo Colpatria: consulta el PIN (consulta_pin) y solo después lo utiliza (utilizar_pin).
-        //  2006 = disponible -> se utiliza; 2007 = ya utilizado para esta placa -> se continúa sin volver a quemarlo.
-        function consultarYUtilizarPin(reinspeccion) {
-            setMensaje('Consultando el PIN...', 'black');
-            $.ajax({
-                url: '<?php echo base_url(); ?>index.php/oficina/ci2/Cci2/consulta_pin',
-                data: JSON.stringify({
-                    pPin: $('#pin_').val(),
-                    pPlaca: vehiculo.numero_placa.toUpperCase(),
-                }),
-                type: 'post',
-                contentType: 'application/json; charset=UTF-8',
-                dataType: 'json',
-                processData: false,
-                async: false,
-                success: function(rta) {
-                    if (rta.codigo === "2006") {
-                        quemarPin(reinspeccion);
-                    } else if (rta.success && (rta.codigo === "2008" || rta.codigo === "2007")) {
-                        inicioRtmYAsignarCi2(reinspeccion);
-                    } else {
-                        setMensaje(rta.mensaje || 'No se pudo consultar el PIN', 'red');
-                    }
-                },
-                error: function() {
-                    setMensaje('ERROR AL CONSULTAR EL PIN EN SICOV', 'red');
-                }
-            });
         }
 
         // mensajeError: respuesta de utilizar_pin, se muestra si la consulta no confirma el PIN como utilizado.
