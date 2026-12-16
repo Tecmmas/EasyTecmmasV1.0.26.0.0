@@ -2498,17 +2498,17 @@
                 processData: false,
                 async: false,
                 success: function(rta) {
-                    var colpatria = $('#chkRecaudoColpatria').is(':checked');
-                    if (rta.codigo === "0000" || (!colpatria && rta.codigo === "1000")) {
+                    if (rta.codigo === "0000") {
                         setMensaje(rta.mensaje, 'green');
                         inicioRtmYAsignarCi2(reinspeccion);
-                    } else if ($('#chkRecaudoColpatria').is(':checked')) {
-                        // Recaudo Colpatria: el PIN pudo quemarse por otro canal; si la consulta lo
-                        // confirma como quemado (2007) se deja pasar, si no consultarPinQuemado muestra el error.
-                        consultarPinQuemado(reinspeccion);
                     } else {
-                        setMensaje(rta.mensaje, 'red');
+                        // Falló o hubo timeout: el PIN pudo quedar quemado (o quemarse por otro canal). Solo se
+                        // deja pasar si la consulta lo confirma como utilizado (2007).
+                        consultarPinQuemado(reinspeccion, rta.mensaje);
                     }
+                },
+                error: function() {
+                    consultarPinQuemado(reinspeccion, 'ERROR AL UTILIZAR EL PIN EN SICOV');
                 }
             });
         };
@@ -2561,7 +2561,12 @@
             });
         }
 
-        function consultarPinQuemado(reinspeccion) {
+        // mensajeError: respuesta de utilizar_pin, se muestra si la consulta no confirma el PIN como utilizado.
+        function consultarPinQuemado(reinspeccion, mensajeError) {
+            var rechazar = function(mensaje) {
+                setMensaje(mensajeError || mensaje || 'No se pudo consultar el PIN', 'red');
+                document.getElementById('btnAsignar').disabled = false;
+            };
             const url = '<?php echo base_url(); ?>index.php/oficina/ci2/Cci2/consulta_pin';
             var data = {
                 pPin: $('#pin_').val(),
@@ -2580,8 +2585,11 @@
                         inicioRtmYAsignarCi2(reinspeccion);
                         // quemadoSICOV();
                     } else {
-                        setMensaje(rta.mensaje, 'red');
+                        rechazar(rta.mensaje);
                     }
+                },
+                error: function() {
+                    rechazar('ERROR AL CONSULTAR EL PIN EN SICOV');
                 }
             });
         }
